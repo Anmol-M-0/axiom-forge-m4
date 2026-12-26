@@ -1,0 +1,36 @@
+# Rust build artifacts
+target/
+**/target/
+*.rs.bk
+mutants.out*
+
+# Precompiled release binaries and archive manifest kept locally
+/axiom-forge
+/bounded-sim
+/foundry-exec
+/SHA256SUMS
+
+# Duplicate of source/axiom-forge-burn/research/data/number-theory-m1/
+/data/number-theory-m1/
+
+# Generated training outputs and ad-hoc results
+/my-model/
+/results.json
+*.tmp
+
+# Python environments and caches
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Experiment artifact outputs
+source/axiom-forge-burn/research/artifacts/burn-m1b/**
+source/axiom-forge-burn/research/artifacts/burn-m1b-r2/**
+
+# Editor / OS metadata
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~

@@ -1,0 +1,5 @@
+four runs of 50000 (seeds 0, 50000, 100000, 150000), added up
+programs 200000 no crash | reached a decision 176911 (88%)
+outcomes {'BadInput': 1373, 'BadProgram': 6882, 'DivByZero': 1072, 'Duplicate': 2600, 'Missing': 4010, 'NegativeCost': 516, 'NoBand': 2513, 'NoPath': 1425, 'NoneFeasible': 33395, 'Ok': 91431, 'OverBudget': 619, 'Overflow': 64, 'Tie': 52085, 'TooLarge': 809, 'TypeError': 1206}
+decisions using each step {'field': 112056, 'fact': 95775, 'const': 84446, 'literal': 56839, 'param': 51379, 'is': 39761, 'judge': 26763, 'reaches': 24418, 'div': 21942, '<': 20604, '<=': 20491, '>=': 20478, '>': 20366, 'not': 19759, 'abs': 18262, 'clamp': 18164, 'mul': 17982, 'neg': 17825, 'or': 17737, 'and': 17730, 'add': 17438, 'sub': 17249, 'within': 14705, 'path': 11018, 'amount': 5878, 'edge': 4928}
+routes equal to a second method 47176

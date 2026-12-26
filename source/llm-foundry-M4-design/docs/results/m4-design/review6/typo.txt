@@ -1,0 +1,14 @@
+version 3.2 (lang32.py)
+same winner                       13603   68.0%
+stopped: Duplicate                 4010   20.1%
+another winner, NO warning         1929    9.6%
+stopped: Tie                        412    2.1%
+stopped: NoneFeasible                46    0.2%
+
+version 3.3 (lang33.py)
+same winner                       13603   68.0%
+stopped: Duplicate                 4010   20.1%
+another winner, with a warning      976    4.9%
+another winner, NO warning          953    4.8%
+stopped: Tie                        412    2.1%
+stopped: NoneFeasible                46    0.2%

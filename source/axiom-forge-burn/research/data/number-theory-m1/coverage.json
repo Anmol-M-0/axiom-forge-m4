@@ -1,0 +1,77 @@
+{
+  "expression_depth_counts": {
+    "1": 8354,
+    "2": 10009,
+    "3": 650
+  },
+  "regime_counts": {
+    "heldout_composition_and_magnitude": 400,
+    "heldout_magnitude": 3600,
+    "heldout_operator_composition": 1259,
+    "standard": 13754
+  },
+  "root_operator_counts": {
+    "ood_combined": {
+      "OMEGA": 200,
+      "PHI": 200
+    },
+    "ood_composition": {
+      "OMEGA": 600,
+      "PHI": 600,
+      "TAU": 59
+    },
+    "ood_magnitude": {
+      "COPRIME": 400,
+      "DIVIDES": 800,
+      "GCD": 400,
+      "LCM": 400,
+      "PHI": 400,
+      "SIGMA": 400,
+      "TAU": 800
+    },
+    "test": {
+      "BIGOMEGA": 3,
+      "COPRIME": 117,
+      "DIVIDES": 234,
+      "GCD": 241,
+      "ISPRIME": 3,
+      "LCM": 179,
+      "OMEGA": 3,
+      "PHI": 120,
+      "SIGMA": 120,
+      "TAU": 299
+    },
+    "train": {
+      "BIGOMEGA": 51,
+      "COPRIME": 950,
+      "DIVIDES": 1900,
+      "GCD": 1988,
+      "ISPRIME": 51,
+      "LCM": 1469,
+      "OMEGA": 51,
+      "PHI": 1001,
+      "SIGMA": 1001,
+      "TAU": 2470
+    },
+    "validation": {
+      "BIGOMEGA": 5,
+      "COPRIME": 133,
+      "DIVIDES": 266,
+      "GCD": 271,
+      "ISPRIME": 5,
+      "LCM": 202,
+      "OMEGA": 5,
+      "PHI": 138,
+      "SIGMA": 138,
+      "TAU": 340
+    }
+  },
+  "split_counts": {
+    "ood_combined": 400,
+    "ood_composition": 1259,
+    "ood_magnitude": 3600,
+    "test": 1319,
+    "train": 10932,
+    "validation": 1503
+  }
+}

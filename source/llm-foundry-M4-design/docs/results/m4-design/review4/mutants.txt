@@ -1,0 +1,1 @@
+mutants 67 | caught 67 | not caught or not applicable 0

@@ -1,0 +1,5 @@
+typed 42 params 189056 vocab 166 prep 12
+20 steps 75.2 s
+{"arm": "typed", "seed": 42, "step": 800, "sec": 388, "dev": {"binary_gate": 64.5, "constrained_choice": 80.5, "numeric_choice": 47.5, "ordinal_score": 37.5, "ranking": 58.0, "tree_branch": 38.0}, "shortcut_free_tree": 38.8, "by_hops": {"1": [41, 244], "2": [39, 75], "3": [34, 44], "4": [38, 26], "5": [0, 6], "6": [40, 5]}}
+{"arm": "typed", "seed": 42, "step": 1600, "sec": 670, "dev": {"binary_gate": 66.8, "constrained_choice": 92.8, "numeric_choice": 54.8, "ordinal_score": 37.5, "ranking": 69.2, "tree_branch": 35.0}, "shortcut_free_tree": 38.2, "by_hops": {"1": [36, 244], "2": [32, 75], "3": [57, 44], "4": [42, 26], "5": [50, 6], "6": [60, 5]}}
+{"arm": "typed", "seed": 42, "step": 2400, "sec": 976, "dev": {"binary_gate": 72.8, "constrained_choice": 93.0, "numeric_choice": 62.2, "ordinal_score": 37.5, "ranking": 77.8, "tree_branch": 33.8}, "shortcut_free_tree": 38.8, "by_hops": {"1": [40, 244], "2": [48, 75], "3": [16, 44], "4": [35, 26], "5": [17, 6], "6": [100, 5]}}

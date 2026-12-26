@@ -1,0 +1,25 @@
+[package]
+name = "bounded-sim"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+description = "A small world with fixed limits: a network chooses each step, an exact engine carries it out and checks it"
+license = "MIT"
+
+[dependencies]
+burn = { version = "=0.22.1", default-features = false, features = ["std", "optim", "flex", "store"] }
+serde_json = "1.0"
+rand = "0.9"
+anyhow = "1.0"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+overflow-checks = true
+
+[profile.dev.package."*"]
+opt-level = 2

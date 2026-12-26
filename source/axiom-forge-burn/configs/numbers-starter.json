@@ -1,0 +1,13 @@
+{
+  "domain": "numbers",
+  "output": "data/generated/numbers-v0.1.0",
+  "seed": 20261225,
+  "max_number": 60,
+  "pair_limit": 15,
+  "surface_variants": 2,
+  "include_ood": true,
+  "split_policy": {
+    "standard_grouped_hash": {"train": 80, "validation": 10, "test": 10},
+    "ood_splits": ["ood_magnitude", "ood_composition"]
+  }
+}

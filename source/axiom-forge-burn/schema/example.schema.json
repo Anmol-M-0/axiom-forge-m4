@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://axiom-forge.local/schema/example.schema.json",
+  "title": "Axiom Forge training example",
+  "type": "object",
+  "required": ["example_id", "scenario_id", "split_group_id", "domain_id", "split", "task_family", "concept_ids", "input", "target", "answer_value", "answer_type", "messages", "generator_version"],
+  "properties": {
+    "example_id": {"type": "string"},
+    "scenario_id": {"type": "string"},
+    "split_group_id": {"type": "string"},
+    "domain_id": {"type": "string"},
+    "domain_name": {"type": "string"},
+    "split": {"enum": ["train", "validation", "test", "ood_magnitude", "ood_composition"]},
+    "task_family": {"type": "string"},
+    "scenario_type": {"type": "string"},
+    "concept_ids": {"type": "array", "items": {"type": "string"}},
+    "template_id": {"type": "string"},
+    "difficulty": {"type": "string"},
+    "language": {"type": "string"},
+    "input": {"type": "string"},
+    "target": {"type": "string"},
+    "answer_value": {},
+    "answer_type": {"type": "string"},
+    "explanation": {"type": "string"},
+    "messages": {"type": "array", "minItems": 3, "items": {"type": "object", "required": ["role", "content"], "properties": {"role": {"type": "string"}, "content": {"type": "string"}}}},
+    "oracle_case": {"type": ["object", "null"]},
+    "source_kind": {"type": "string"},
+    "generator_version": {"type": "string"}
+  },
+  "additionalProperties": true
+}

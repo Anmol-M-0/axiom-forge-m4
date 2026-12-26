@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://axiom-forge.local/schema/knowledge.schema.json",
+  "title": "Axiom Forge knowledge record",
+  "type": "object",
+  "required": ["record_id", "record_type", "domain_id", "generator_version"],
+  "properties": {
+    "record_id": {"type": "string", "minLength": 1},
+    "record_type": {"enum": ["concept", "relation", "rule", "boundary_fact"]},
+    "domain_id": {"type": "string"},
+    "name": {"type": "string"},
+    "definition": {"type": "string"},
+    "prerequisites": {"type": "array", "items": {"type": "string"}},
+    "subject": {"type": "string"},
+    "predicate": {"type": "string"},
+    "object": {"type": "string"},
+    "text": {"type": "string"},
+    "concept_ids": {"type": "array", "items": {"type": "string"}},
+    "generator_version": {"type": "string"}
+  },
+  "additionalProperties": true
+}

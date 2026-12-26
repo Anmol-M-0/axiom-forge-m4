@@ -1,0 +1,58 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "M4 language 3.4: a result",
+ "type": "object",
+ "required": [
+  "language",
+  "outcome",
+  "picked",
+  "excluded",
+  "warnings"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "language": {
+   "const": "3.4"
+  },
+  "outcome": {
+   "enum": [
+    "Ok",
+    "Tie",
+    "NoneFeasible",
+    "Missing",
+    "Duplicate",
+    "TypeError",
+    "DivByZero",
+    "NoPath",
+    "NoBand",
+    "NegativeCost",
+    "Overflow",
+    "OverBudget",
+    "TooLarge",
+    "BadProgram",
+    "BadInput"
+   ]
+  },
+  "picked": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "excluded": {
+   "type": "object",
+   "additionalProperties": {
+    "enum": [
+     "test",
+     "NoPath"
+    ]
+   }
+  },
+  "warnings": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  }
+ }
+}

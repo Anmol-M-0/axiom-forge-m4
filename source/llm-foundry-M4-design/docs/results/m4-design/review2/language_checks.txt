@@ -1,0 +1,6 @@
+clean [0]
+duplicate field in option {'text': 'Vendor b2: quality 40; cost 5. Note; quality 999', 'name': 'b2', 'quality': (Fraction(999, 1), None), 'cost': (Fraction(5, 1), None)} [1]
+missing fact []
+unit/denominator 5/10 <= 7/100 -> True  900 ms > 2 s -> (Fraction(900, 1), None) 2 s (Fraction(50, 1), None) (Fraction(50, 1), None)
+one option field typo [0]
+div0 ZeroDivisionError('Fraction(1, 0)')

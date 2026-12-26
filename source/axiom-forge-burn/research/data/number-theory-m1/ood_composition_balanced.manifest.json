@@ -1,0 +1,48 @@
+{
+  "dataset": "posthoc-balanced-number-theory-composition-diagnostic",
+  "families": {
+    "omega_gcd": {
+      "count": 25,
+      "targets": {
+        "0": 8,
+        "1": 8,
+        "2": 8,
+        "3": 1
+      }
+    },
+    "phi_gcd": {
+      "count": 66,
+      "targets": {
+        "1": 8,
+        "10": 8,
+        "12": 8,
+        "16": 3,
+        "18": 4,
+        "2": 8,
+        "20": 1,
+        "22": 1,
+        "28": 1,
+        "4": 8,
+        "6": 8,
+        "8": 8
+      }
+    },
+    "tau_phi": {
+      "count": 26,
+      "targets": {
+        "1": 1,
+        "2": 3,
+        "3": 4,
+        "4": 4,
+        "5": 4,
+        "6": 4,
+        "8": 4,
+        "9": 2
+      }
+    }
+  },
+  "purpose": "shortcut audit only; post-hoc diagnostic and not confirmatory evidence for the frozen M1 hypothesis test",
+  "rows": 117,
+  "sampling": "cap examples per target integer separately within each withheld composition family",
+  "seed": 20261225
+}

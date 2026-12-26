@@ -1,0 +1,15 @@
+Limits: cost <= 10. -> ({'cost': (Fraction(10, 1), None)}, 'picks', [0])
+Limits: cost >= 10. -> ({'cost': (Fraction(10, 1), None)}, 'picks', [0])
+Limits: cost = 10. -> ({'cost': (Fraction(10, 1), None)}, 'picks', [0])
+fact given twice -> {'cost': (Fraction(10, 1), None)}
+score below the lowest band -> CRASH IndexError('list index out of range')
+band label not among the options -> []
+yes/no rule, options approve/reject -> []
+value 1,000 -> '1,000'
+value $48 -> '$48'
+value 48 USD -> '48 USD'
+value 900ms -> (Fraction(900, 1), None)
+value 5% -> (Fraction(5, 1), None)
+record with 1,000 -> {'text': 'Vendor a1: quality 1,000; cost 5', 'name': 'a1', 'cost': (Fraction(5, 1), None)}
+two options reach the goal -> [0, 1]
+option that mentions abstain -> [2, 3]

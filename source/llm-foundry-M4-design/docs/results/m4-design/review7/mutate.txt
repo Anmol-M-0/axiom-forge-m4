@@ -1,0 +1,10 @@
+by hand 65 | noticed by the cases 65 
+automatic 820 | noticed by the cases 812 
+NOT NOTICED BY CASES auto line 116: one higher: '0' 
+NOT NOTICED BY CASES auto line 127: one higher: '0' 
+NOT NOTICED BY CASES auto line 322: one higher: '1' 
+NOT NOTICED BY CASES auto line 165: flipped: 'False' 
+NOT NOTICED BY CASES auto line 322: one higher: '1' 
+NOT NOTICED BY CASES auto line 90: flipped: 'False' 
+NOT NOTICED BY CASES auto line 291: one higher: '0' 
+NOT NOTICED BY CASES auto line 352: one higher: '1' 

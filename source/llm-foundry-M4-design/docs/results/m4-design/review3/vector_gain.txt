@@ -1,0 +1,2 @@
+word vectors minus from scratch 33.3 points, 95% range [21.2 45.5]
+word vectors minus from scratch, 20% of words hidden 18.3 points, 95% range [ 7.6 28.9]

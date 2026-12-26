@@ -1,0 +1,52 @@
+{
+  "experiment": "axiom-forge-burn-m1b",
+  "project_version": "0.3.0",
+  "burn_version": "0.22.1",
+  "backend": "flex",
+  "seeds": [
+    20261228,
+    20261229,
+    20261230
+  ],
+  "epochs": 30,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "patience": 6,
+  "arms": [
+    {
+      "name": "B0_answer_only",
+      "trace_weight": 0.0
+    },
+    {
+      "name": "B1_intermediate_supervision",
+      "trace_weight": 0.25
+    }
+  ],
+  "positive_only_training": true,
+  "primary_metrics": [
+    "free_running_exact_match",
+    "valid_integer_rate",
+    "unique_predictions",
+    "top_prediction_share",
+    "training_majority_baseline_accuracy",
+    "intermediate_node_exact_match"
+  ],
+  "model_selection": "validation_composite_loss_only",
+  "sealed_splits": [
+    "test",
+    "ood_composition",
+    "ood_magnitude",
+    "ood_combined",
+    "ood_composition_balanced_diagnostic"
+  ],
+  "notes": [
+    "B0 and B1 use identical architecture, data, seeds, optimizer, and training budget; only trace_weight differs.",
+    "The balanced composition file is a post-hoc diagnostic and not a confirmatory preregistered test.",
+    "No malformed or adversarial input examples are used as neural gradient-training examples.",
+    "Valid mathematical tasks may have zero-valued results; positive-only means valid well-formed scenarios, not positive numeric labels.",
+    "All oracle labels are independently recomputed before examples enter the training loader.",
+    "Oracle-computed targets and intermediate values are supervision only and are not part of model-visible AST features.",
+    "The output decoder applies an unsigned-integer grammar mask; sequence log probability is not answer-level calibrated confidence."
+  ],
+  "minimum_rust_version": "1.95"
+}

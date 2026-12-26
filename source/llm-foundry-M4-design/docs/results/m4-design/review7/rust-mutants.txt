@@ -1,0 +1,16 @@
+cargo mutants 27.1.0 on foundry-exec, release profile, 2026-12-25
+
+automatic breaks                       579
+do not compile                          34
+noticed (a test fails or hangs)        539
+not noticed                              6
+
+The first full run left 11 more unnoticed in main.rs and 8 in the engine. Added for them: tests/command.rs, a unit test for the bottoms of long
+decimals, and requests for numbers with an exponent, misplaced commas, and depth counted through the second part, `amount` and `clamp`.
+The changed code was rechecked with --iterate, which tests only what was not noticed before.
+
+NOT NOTICED, and none can change a result:
+src/num.rs:29:75    replace | with ^ in Wide::mul        the two sides share no bits
+src/num.rs:46:32    replace | with ^ in Wide::div_rem    the same
+src/num.rs:135:40   replace < with <= in Frac::div       differs only for a division by 0, which gives None before
+src/program.rs:127  guard replaced by true, by false, and without its !     only the wording of the reason on standard error

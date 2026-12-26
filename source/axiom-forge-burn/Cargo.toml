@@ -1,0 +1,32 @@
+[package]
+name = "axiom-forge"
+version = "0.3.0"
+edition = "2024"
+rust-version = "1.95"
+description = "Burn-native number-theory research model for Axiom Forge"
+license = "MIT"
+
+[dependencies]
+burn = { version = "=0.22.1", default-features = false, features = ["std", "optim", "flex", "store"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+rand = "0.9"
+sha2 = "0.10"
+anyhow = "1.0"
+
+[features]
+default = []
+wgpu = ["burn/wgpu"]
+cubecl-cpu = ["burn/cpu"]
+
+[[bin]]
+name = "axiom-forge"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+
+[profile.dev.package."*"]
+opt-level = 2

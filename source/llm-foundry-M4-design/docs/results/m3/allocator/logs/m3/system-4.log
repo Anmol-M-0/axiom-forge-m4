@@ -1,0 +1,12 @@
+run system-4-1798056553123 -> /tmp/fedora-0/s/809255496724/scratchpad/bench-out/m3/runs/system-4-1798056553123
+data: train 59081, val 876, temp 1681, conf 3271, risk 3259, test 4104, ood 4018 (seed-v1.1.0-resplit-1); overlap audit clean
+model: set scorer, 216512 parameters, vocab 512; ready in 2.5s
+step     5  loss 1.7864  6361 tok/s  1568 ms/step  mem 0 B
+step    10  loss 1.4730  7130 tok/s  1180 ms/step  mem 0 B
+step    15  loss 1.5182  7138 tok/s  1086 ms/step  mem 0 B
+step    20  loss 1.6512  6718 tok/s  1182 ms/step  mem 0 B
+step    25  loss 1.4904  6805 tok/s  1169 ms/step  mem 0 B
+step    25  val macro 40.9%  nll 1.507  (abstention 100.0%, binary_gate 65.0%, constrained_choice 61.0%, domain_routing 22.0%, graph_navigation 71.0%, mcq_grounded 33.3%, numeric_choice 18.0%, ordinal_score 37.0%, ranking 18.0%, tree_branch 35.0%)
+done in 42s (training 29s), peak RSS 1.2 GiB
+
+run directory: /tmp/fedora-0/s/809255496724/scratchpad/bench-out/m3/runs/system-4-1798056553123

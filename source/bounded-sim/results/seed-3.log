@@ -1,0 +1,332 @@
+tasks made in 67s
+seed 3
+  epoch  1: training 2.9405, validation 2.5775, 133s
+  epoch  2: training 2.4199, validation 2.3277, 91s
+  epoch  3: training 2.2524, validation 2.1937, 90s
+  epoch  4: training 2.1543, validation 2.1566, 97s
+  epoch  5: training 2.0809, validation 2.0764, 102s
+  epoch  6: training 2.0229, validation 2.0487, 103s
+  epoch  7: training 1.9758, validation 2.0209, 92s
+  epoch  8: training 1.9336, validation 1.9850, 94s
+  epoch  9: training 1.8993, validation 1.9573, 103s
+  epoch 10: training 1.8691, validation 1.9461, 104s
+  epoch 11: training 1.8431, validation 1.9321, 110s
+  epoch 12: training 1.8226, validation 1.9243, 106s
+practised combinations, new numbers: {
+  "seed 3": {
+    "network first": {
+      "seconds for all tasks": 9.865369561,
+      "solved within calls": {
+        "10": 0.397,
+        "100": 0.862,
+        "1000": 0.995,
+        "3": 0.179,
+        "30": 0.612,
+        "300": 0.962
+      }
+    },
+    "network, one attempt": 0.291
+  },
+  "tasks": 1000,
+  "without a network": {
+    "closest first": {
+      "seconds for all tasks": 0.94755154,
+      "solved within calls": {
+        "10": 0.012,
+        "100": 0.142,
+        "1000": 0.409,
+        "3": 0.001,
+        "30": 0.052,
+        "300": 0.232
+      }
+    },
+    "random attempts": {
+      "seconds for all tasks": 1.01272575,
+      "solved within calls": {
+        "10": 0.011,
+        "100": 0.063,
+        "1000": 0.319,
+        "3": 0.001,
+        "30": 0.023,
+        "300": 0.163
+      }
+    },
+    "random, one attempt": 0.002,
+    "shortest first": {
+      "seconds for all tasks": 9.938904983,
+      "solved within calls": {
+        "10": 0.0,
+        "100": 0.06,
+        "1000": 0.42,
+        "3": 0.0,
+        "30": 0.0,
+        "300": 0.183
+      }
+    }
+  }
+}
+practised combinations, new numbers, 2 steps: {
+  "seed 3": {
+    "network first": {
+      "seconds for all tasks": 0.945497579,
+      "solved within calls": {
+        "10": 0.734,
+        "100": 1.0,
+        "1000": 1.0,
+        "3": 0.352,
+        "30": 0.942,
+        "300": 1.0
+      }
+    },
+    "network, one attempt": 0.492
+  },
+  "tasks": 500,
+  "without a network": {
+    "closest first": {
+      "seconds for all tasks": 0.423820082,
+      "solved within calls": {
+        "10": 0.022,
+        "100": 0.238,
+        "1000": 0.688,
+        "3": 0.002,
+        "30": 0.076,
+        "300": 0.372
+      }
+    },
+    "random attempts": {
+      "seconds for all tasks": 0.410800355,
+      "solved within calls": {
+        "10": 0.016,
+        "100": 0.154,
+        "1000": 0.608,
+        "3": 0.0,
+        "30": 0.064,
+        "300": 0.324
+      }
+    },
+    "random, one attempt": 0.01,
+    "shortest first": {
+      "seconds for all tasks": 3.811218393,
+      "solved within calls": {
+        "10": 0.0,
+        "100": 0.1,
+        "1000": 0.818,
+        "3": 0.0,
+        "30": 0.0,
+        "300": 0.348
+      }
+    }
+  }
+}
+practised combinations, new numbers, 3 steps: {
+  "seed 3": {
+    "network first": {
+      "seconds for all tasks": 7.457818185,
+      "solved within calls": {
+        "10": 0.06,
+        "100": 0.724,
+        "1000": 0.99,
+        "3": 0.006,
+        "30": 0.282,
+        "300": 0.924
+      }
+    },
+    "network, one attempt": 0.09
+  },
+  "tasks": 500,
+  "without a network": {
+    "closest first": {
+      "seconds for all tasks": 0.507475171,
+      "solved within calls": {
+        "10": 0.0,
+        "100": 0.004,
+        "1000": 0.108,
+        "3": 0.0,
+        "30": 0.002,
+        "300": 0.05
+      }
+    },
+    "random attempts": {
+      "seconds for all tasks": 0.668456928,
+      "solved within calls": {
+        "10": 0.0,
+        "100": 0.0,
+        "1000": 0.024,
+        "3": 0.0,
+        "30": 0.0,
+        "300": 0.004
+      }
+    },
+    "random, one attempt": 0.0,
+    "shortest first": {
+      "seconds for all tasks": 6.140969983,
+      "solved within calls": {
+        "10": 0.0,
+        "100": 0.0,
+        "1000": 0.0,
+        "3": 0.0,
+        "30": 0.0,
+        "300": 0.0
+      }
+    }
+  }
+}
+held-out combinations: {
+  "seed 3": {
+    "network first": {
+      "seconds for all tasks": 26.619232386,
+      "solved within calls": {
+        "10": 0.128,
+        "100": 0.55,
+        "1000": 0.932,
+        "3": 0.031,
+        "30": 0.302,
+        "300": 0.771
+      }
+    },
+    "network, one attempt": 0.076
+  },
+  "tasks": 1000,
+  "without a network": {
+    "closest first": {
+      "seconds for all tasks": 0.719560478,
+      "solved within calls": {
+        "10": 0.003,
+        "100": 0.045,
+        "1000": 0.254,
+        "3": 0.0,
+        "30": 0.011,
+        "300": 0.101
+      }
+    },
+    "random attempts": {
+      "seconds for all tasks": 0.731733776,
+      "solved within calls": {
+        "10": 0.002,
+        "100": 0.023,
+        "1000": 0.165,
+        "3": 0.0,
+        "30": 0.005,
+        "300": 0.065
+      }
+    },
+    "random, one attempt": 0.0,
+    "shortest first": {
+      "seconds for all tasks": 11.362738021,
+      "solved within calls": {
+        "10": 0.0,
+        "100": 0.024,
+        "1000": 0.295,
+        "3": 0.0,
+        "30": 0.0,
+        "300": 0.083
+      }
+    }
+  }
+}
+held-out combinations, 2 steps: {
+  "seed 3": {
+    "network first": {
+      "seconds for all tasks": 4.261033507,
+      "solved within calls": {
+        "10": 0.244,
+        "100": 0.878,
+        "1000": 1.0,
+        "3": 0.06,
+        "30": 0.556,
+        "300": 0.984
+      }
+    },
+    "network, one attempt": 0.14
+  },
+  "tasks": 500,
+  "without a network": {
+    "closest first": {
+      "seconds for all tasks": 0.234304445,
+      "solved within calls": {
+        "10": 0.004,
+        "100": 0.104,
+        "1000": 0.494,
+        "3": 0.0,
+        "30": 0.034,
+        "300": 0.234
+      }
+    },
+    "random attempts": {
+      "seconds for all tasks": 0.498454813,
+      "solved within calls": {
+        "10": 0.004,
+        "100": 0.046,
+        "1000": 0.378,
+        "3": 0.0,
+        "30": 0.016,
+        "300": 0.138
+      }
+    },
+    "random, one attempt": 0.004,
+    "shortest first": {
+      "seconds for all tasks": 4.186264623,
+      "solved within calls": {
+        "10": 0.0,
+        "100": 0.058,
+        "1000": 0.626,
+        "3": 0.0,
+        "30": 0.0,
+        "300": 0.188
+      }
+    }
+  }
+}
+held-out combinations, 3 steps: {
+  "seed 3": {
+    "network first": {
+      "seconds for all tasks": 19.665261104,
+      "solved within calls": {
+        "10": 0.012,
+        "100": 0.222,
+        "1000": 0.864,
+        "3": 0.002,
+        "30": 0.048,
+        "300": 0.558
+      }
+    },
+    "network, one attempt": 0.012
+  },
+  "tasks": 500,
+  "without a network": {
+    "closest first": {
+      "seconds for all tasks": 0.291283993,
+      "solved within calls": {
+        "10": 0.0,
+        "100": 0.008,
+        "1000": 0.032,
+        "3": 0.0,
+        "30": 0.002,
+        "300": 0.012
+      }
+    },
+    "random attempts": {
+      "seconds for all tasks": 0.662687894,
+      "solved within calls": {
+        "10": 0.0,
+        "100": 0.002,
+        "1000": 0.01,
+        "3": 0.0,
+        "30": 0.0,
+        "300": 0.002
+      }
+    },
+    "random, one attempt": 0.0,
+    "shortest first": {
+      "seconds for all tasks": 5.803360982,
+      "solved within calls": {
+        "10": 0.0,
+        "100": 0.0,
+        "1000": 0.0,
+        "3": 0.0,
+        "30": 0.0,
+        "300": 0.0
+      }
+    }
+  }
+}

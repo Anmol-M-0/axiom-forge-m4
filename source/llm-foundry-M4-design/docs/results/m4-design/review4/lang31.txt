@@ -1,0 +1,3 @@
+cases 132 as expected 132
+outcomes covered ['BadInput', 'BadProgram', 'DivByZero', 'Duplicate', 'Missing', 'NegativeCost', 'NoBand', 'NoPath', 'NoneFeasible', 'Ok', 'OverBudget', 'Overflow', 'Tie', 'TypeError'] not covered []
+random programs 200000, no crash or hang; outcomes {'BadInput': 10711, 'BadProgram': 85229, 'DivByZero': 138, 'Missing': 15453, 'NegativeCost': 9287, 'NoBand': 355, 'NoPath': 3, 'NoneFeasible': 4296, 'Ok': 10890, 'Overflow': 447, 'Tie': 8353, 'TypeError': 54838}

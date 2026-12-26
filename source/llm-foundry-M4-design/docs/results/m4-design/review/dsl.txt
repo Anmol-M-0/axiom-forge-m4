@@ -1,0 +1,7 @@
+numeric_choice {'right': 11340} program nodes max 17 
+constrained_choice {'right': 9071, 'tie': 1} program nodes max 67 
+binary_gate {'right': 7560} program nodes max 16 
+ordinal_score {'right': 4417, 'wrong': 4} program nodes max 47 ([2], 0, 'Risk evidence: severity=60/100; repeat_occurrences=10; affected_scope=12/100.', 'Rate the operational risk using the supplied rubric: very_low <20; low 20-39; moderate 40-59; high 60-79; critical >=80.', ['moderate', 'critical', 'high'])
+ranking {'right': 7548, 'tie': 12} program nodes max 45 
+tree_branch {'right': 7417} program nodes max 14 
+graph_navigation {'right': 4402, 'tie': 134} program nodes max 24 

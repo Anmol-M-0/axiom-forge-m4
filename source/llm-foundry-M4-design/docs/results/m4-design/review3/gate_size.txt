@@ -1,0 +1,7 @@
+answered | most wrong allowed | chance to pass if the true rate is 2% | 3%
+59 | 0 | 0.3 | 0.17
+100 | 1 | 0.4 | 0.19
+180 | 3 | 0.51 | 0.21
+240 | 6 | 0.79 | 0.42
+300 | 8 | 0.85 | 0.45
+400 | 12 | 0.94 | 0.58

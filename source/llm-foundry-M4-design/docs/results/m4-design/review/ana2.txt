@@ -1,0 +1,12 @@
+seed 0 new prog [np.float64(72.0), np.float64(90.7), np.float64(89.0), np.float64(78.5), np.float64(77.8)]
+seed 1 new prog [np.float64(90.4), np.float64(76.7), np.float64(74.5), np.float64(78.5), np.float64(74.6)]
+seed 2 new prog [np.float64(100.0), np.float64(94.3), np.float64(89.0), np.float64(78.5), np.float64(77.8)]
+mean 82.8 min 72.0 answer ok 83.7
+per wording x op: share of 50 fully right / fully wrong (>=95% / <=5%, seeds pooled)
+50 35 5
+worst [(0.0, ('max', 5)), (0.0, ('max', 7)), (0.0, ('max', 8)), (0.0, ('min', 7)), (0.0, ('min', 8)), (0.33, ('cap', 1)), (0.67, ('cap', 0)), (0.67, ('floor', 1)), (0.67, ('max', 2)), (0.67, ('min', 2)), (0.67, ('min', 3)), (0.67, ('near', 5))]
+one reader, threshold set on trained wording answers 34 % ; wrong among answered 4.4 %
+one reader, always answers answers 100 % ; wrong among answered 17.2 %
+three readers, all agree answers 75 % ; wrong among answered 4.3 %
+three readers, majority answers 95 % ; wrong among answered 7.9 %
+one reader, threshold set on other unseen wordings (10% target) answers 90 % ; wrong among answered 9.3 %

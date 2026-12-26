@@ -1,0 +1,13 @@
+regeneration mismatches 0 of 14400
+answers differ 1134 0.236 answer wrong 0
+same program 3623 0.755 answer wrong 153
+programs differ, same answer 43 0.009 answer wrong 5
+answer-level: answered 0.764 wrong 0.043 | program-vote: wrong answer 0.042
+right answer among candidates when asked 0.723 distinct answers Counter({2: 903, 3: 185, 1: 46})
+decisions | ask when answers differ: questions, answered %, wrong % | confirm every new phrase: questions, answered %
+50 | 7.7 84.6 3.6 31.5 37.0
+100 | 11.1 88.9 3.1 43.3 56.7
+250 | 13.3 94.7 2.6 49.6 80.2
+500 | 13.9 97.2 2.4 50.0 90.0
+1000 | 14.0 98.6 2.3 50.0 95.0
+4800 | 14.0 99.7 2.2 50.0 99.0

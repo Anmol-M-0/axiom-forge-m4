@@ -1,0 +1,4 @@
+dm1-042932 exact 60 float 59.99999999999999 rule high label moderate
+dm1-043546 exact 60 float 59.99999999999999 rule high label moderate
+dm1-044382 exact 60 float 59.99999999999999 rule high label moderate
+dm1-044727 exact 60 float 59.99999999999999 rule high label moderate

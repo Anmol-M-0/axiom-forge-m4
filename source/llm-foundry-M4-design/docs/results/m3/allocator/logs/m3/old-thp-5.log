@@ -1,0 +1,12 @@
+run old-thp-5-1798056595407 -> /tmp/fedora-0/s/809255496724/scratchpad/bench-out/m3/runs/old-thp-5-1798056595407
+data: train 59081, val 876, temp 1681, conf 3271, risk 3259, test 4104, ood 4018 (seed-v1.1.0-resplit-1); overlap audit clean
+model: set scorer, 216512 parameters, vocab 512; ready in 3.1s
+step     5  loss 1.7864  4973 tok/s  2006 ms/step  mem 347.0 MiB
+step    10  loss 1.4730  5555 tok/s  1514 ms/step  mem 347.8 MiB
+step    15  loss 1.5182  5769 tok/s  1343 ms/step  mem 347.9 MiB
+step    20  loss 1.6512  5940 tok/s  1337 ms/step  mem 348.7 MiB
+step    25  loss 1.4904  6177 tok/s  1288 ms/step  mem 348.0 MiB
+step    25  val macro 40.9%  nll 1.507  (abstention 100.0%, binary_gate 65.0%, constrained_choice 61.0%, domain_routing 22.0%, graph_navigation 71.0%, mcq_grounded 33.3%, numeric_choice 18.0%, ordinal_score 37.0%, ranking 18.0%, tree_branch 35.0%)
+done in 46s (training 32s), peak RSS 1.3 GiB
+
+run directory: /tmp/fedora-0/s/809255496724/scratchpad/bench-out/m3/runs/old-thp-5-1798056595407

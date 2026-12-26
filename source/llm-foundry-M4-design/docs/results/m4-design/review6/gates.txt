@@ -1,0 +1,16 @@
+independent answers or wordings needed for an 80% chance to pass
+  gate 95%, really 97%: 630
+  gate 95%, really 98%: 260
+  gate 95%, really 99%: 130
+  gate 90%, really 91%: 5420
+  gate 90%, really 93%: 550
+  gate 90%, really 95%: 180
+  gate 90%, really 97%: 90
+20 people, 6 answers each, taken as independent: misses allowed 1 | chance to pass if really 98%: 0.31
+20 people without one mistake, counted by person: shows only 0.86
+people whose answers go together (rho 0.1); answers divided by the measured design effect, at least 1.5; 2,000 trials each
+  people x questions | chance to pass if really 95% (should be at most 5%), 97%, 98%, 99%
+  20 x 8: 1% 8% 25% 57%
+  40 x 8: 3% 29% 59% 87%
+  60 x 8: 3% 36% 71% 94%
+  80 x 8: 2% 49% 85% 99%

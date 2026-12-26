@@ -1,0 +1,46 @@
+graph ok (b=3,a=10) => ('Ok', ['b'], {})
+graph, option b misspelled "bb" => ('Ok', ['a'], {'bb': 'NoPath'})
+graph, current misspelled => ('NoneFeasible', [], {'a': 'NoPath', 'b': 'NoPath'})
+tree numeric node names => ('TypeError', [], {})
+tree node names like 7c => ('TypeError', [], {})
+tree option with no links => ('Missing', [], {})
+reader bands invented => ('Ok', ['high'], {})
+origin omitted, const => ('Ok', ['yes'], {})
+band label not text => CRASH AttributeError 'int' object has no attribute 'lower'
+link cost text => CRASH ValueError Invalid literal for Fraction: '5 ms'
+data field called id ignored => ('TypeError', [], {})
+date 12/24 vs 1/24 => ('Ok', ['yes'], {})
+scale 7/0 => ('Ok', ['yes'], {})
+007 is 7 => ('Ok', ['yes'], {})
+strict: cost < "<= 10" => ('TypeError', [], {})
+flipped: fact >= cost with "<= 10" => ('TypeError', [], {})
+10% * 200 => ('Ok', ['yes'], {})
+ms vs MS => ('TypeError', [], {})
+-$5 => ('TypeError', [], {})
+.5 => ('TypeError', [], {})
+duplicate by case => ('Ok', ['b'], {})
+no options => ('NoneFeasible', [], {})
+judge range => ('Ok', ['a'], {})
+number < judge => ('TypeError', [], {})
+bucket picks abstain option => ('Ok', ['Abstain'], {})
+deep => CRASH RecursionError maximum recursion depth exceeded
+dead where hides Missing in value => ('Ok', ['a'], {'b': 'test'})
+steps never used in a non-BadProgram case ['>=', 'neg', 'not']
+{'field': 43, 'fact': 34, 'literal': 5, 'param': 5, 'const': 104, 'add': 7, 'sub': 4, 'mul': 7, 'div': 2, 'abs': 1, 'neg': 0, 'clamp': 1, 'amount': 4, 'edge': 3, 'path': 4, 'reaches': 3, 'judge': 3, 'within': 1, 'is': 47, 'not': 0, '<': 1, '<=': 8, '>': 7, '>=': 0}
+mutant reach stop at missing node -> caught by 1
+mutant not -> identity -> SURVIVES
+mutant neg -> identity -> SURVIVES
+mutant clamp ignores bounds -> SURVIVES
+mutant unit*unit allowed -> SURVIVES
+mutant equal-unit division keeps unit -> SURVIVES
+mutant strict < treated as <= -> SURVIVES
+mutant strict > treated as >= -> SURVIVES
+mutant duplicate link accepted -> SURVIVES
+mutant within accepts plain number -> SURVIVES
+mutant score vs unit number -> SURVIVES
+mutant missing judge = 0 -> SURVIVES
+mutant missing literal -> SURVIVES
+mutant band value with unit ok -> SURVIVES
+mutant h=60s -> SURVIVES
+mutant abstain option scored -> caught by 5
+mutant error in one option skips it -> caught by 3

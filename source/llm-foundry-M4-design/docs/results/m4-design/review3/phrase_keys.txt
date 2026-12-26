@@ -1,0 +1,26 @@
+regeneration mismatches 0 of 14400
+distinct phrases: order ignored 50 | order counted 300
+ORDER COUNTED:
+decisions | ask when answers differ: questions, answered %, wrong % | confirm every new phrase: questions, answered %
+50 | 11.0 78.0 4.4 45.8 8.4
+100 | 20.4 79.6 4.2 84.8 15.2
+250 | 39.8 84.1 3.9 168.1 32.7
+500 | 57.1 88.6 3.7 241.4 51.7
+1000 | 68.1 93.2 3.4 287.9 71.2
+4800 | 71.0 98.5 3.2 300.0 93.8
+PARAMETER NAMES BLANKED, number stored by position:
+250 decisions: reuse points at the wrong number, % of all reuses 37.5 | of reuses that need a number 67.6
+1000 decisions: reuse points at the wrong number, % of all reuses 37.8 | of reuses that need a number 67.3
+4800 decisions: reuse points at the wrong number, % of all reuses 37.8 | of reuses that need a number 67.2
+AGREED ERRORS, how each reader took the wording:
+'return the top value' | seed 0 | read as min | 106
+'return the top value' | seed 1 | read as min | 106
+'return the top value' | seed 2 | read as min | 106
+'give me the number that no other option exceeds' | seed 0 | read as floor | 106
+'give me the number that no other option exceeds' | seed 1 | read as cap | 106
+'give me the number that no other option exceeds' | seed 2 | read as cap | 106
+'prefer more over less: choose the extreme' | seed 0 | read as cap | 89
+'prefer more over less: choose the extreme' | seed 1 | read as cap | 39
+'prefer more over less: choose the extreme' | seed 1 | read as floor | 50
+'prefer more over less: choose the extreme' | seed 2 | read as cap | 59
+'prefer more over less: choose the extreme' | seed 2 | read as floor | 30

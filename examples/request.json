@@ -1,0 +1,5 @@
+{"language":"3.4",
+ "program":["pick","max",[["field","score"]],["<=",["field","cost"],["param","cap"]],null],
+ "input":{"params":[["cap","48"]],
+          "options":[{"id":"a","fields":[["score","7"],["cost","50"]]},
+                     {"id":"b","fields":[["score","5"],["cost","40"]]}]}}

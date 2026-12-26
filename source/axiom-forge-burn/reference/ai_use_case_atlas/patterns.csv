@@ -1,0 +1,21 @@
+﻿pattern,description,example_workflows,evaluation_focus
+classification,Map an input to one of known labels,"document routing, support intent, defect type","Evaluate precision/recall per class, calibration, class imbalance, abstention."
+information_extraction,Convert unstructured content into a typed schema,"invoice fields, contract obligations, medical coding suggestions","Validate schema, provenance spans, field-level confidence, reconciliation."
+retrieval_augmented_generation,Retrieve evidence then generate an answer grounded in that evidence,"policy assistant, enterprise search, legal research","Measure recall@k, answer faithfulness, citation correctness, freshness, access filtering."
+forecasting,Predict future values or events,"demand, cash flow, grid load, staffing","Use temporal holdouts, backtests, prediction intervals, baseline comparison."
+anomaly_detection,Identify deviations from normal patterns,"fraud signals, telemetry, process quality","Measure alert burden, precision at review capacity, drift, adversarial adaptation."
+ranking,"Order options by relevance, utility or risk","search results, product ranking, lead prioritisation","Measure ranking quality, exposure bias, diversity, fairness, counterfactual effects."
+generative_creation,Generate content from instructions and context,"text, code, image, audio, video, design","Measure task success, factuality, originality, rights, controllability, review effort."
+tool_using_agent,Use external tools to pursue a bounded goal,"service workflows, coding agent, data analyst","Measure task completion, tool correctness, permissions, rollback, cost and latency."
+workflow_state_machine,Run a deterministic multi-step process with AI at selected decision points,"invoice processing, onboarding, claims intake","Test transitions, idempotency, retries, dead letters, human approvals, audit replay."
+optimization_solver,Choose actions under objectives and constraints,"routing, scheduling, inventory, pricing","Check feasibility, objective quality, robustness, constraint violations, explainability."
+computer_vision_pipeline,"Detect, segment, track or classify visual evidence","inspection, medical image support, satellite analytics","Validate per site/device, image quality, sensitivity, false negatives, distribution shift."
+speech_pipeline,"Transcribe, diarise, translate or synthesise speech","contact centre, accessibility, voice interface","Measure word error rate, speaker attribution, latency, accent/language coverage."
+multimodal_reasoning,Jointly interpret multiple modalities,"video + sensor maintenance, document + image verification",Evaluate each modality and fusion benefit; assess modality-specific failure modes.
+digital_twin_simulation,Predict behaviour using a calibrated model of a real system,"manufacturing, energy, logistics","Calibrate against real data, quantify uncertainty, monitor sim-to-real gaps."
+closed_loop_control,"Observe, decide, act and re-observe in a physical or digital environment","robotics, process control, grid optimisation","Use independent safety envelope, fail-safe defaults, bounded action space, hardware validation."
+human_in_the_loop,Route uncertain or consequential outputs to qualified reviewers,"claims, medical workflows, employment, public services","Measure reviewer agreement, override rates, workload, appeal outcomes, automation bias."
+graph_learning,Model relationships and detect patterns in networks,"fraud, supply chain, knowledge graph","Test leakage, graph drift, cold-start, explainability and privacy."
+scientific_surrogate,Approximate an expensive simulation or experimental process,"materials, molecules, climate, engineering",Benchmark against validated solvers/experiments and report uncertainty.
+federated_or_private_learning,Learn across distributed datasets while limiting raw data movement,"health systems, edge devices, financial institutions","Assess leakage, privacy budgets, client heterogeneity, communication overhead."
+synthetic_data,"Generate artificial examples for training, testing or privacy-preserving analysis","test fixtures, rare events, simulation","Check utility, fidelity, coverage, memorisation, privacy leakage, provenance."

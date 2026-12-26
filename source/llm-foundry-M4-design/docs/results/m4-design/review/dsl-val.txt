@@ -1,0 +1,8 @@
+== language on val
+numeric_choice {'right': 100} program nodes max 17 
+constrained_choice {'right': 100} program nodes max 67 
+binary_gate {'right': 100} program nodes max 16 
+ordinal_score {'right': 100} program nodes max 47 
+ranking {'right': 100} program nodes max 45 
+tree_branch {'right': 100} program nodes max 14 
+graph_navigation {'right': 99, 'tie': 1} program nodes max 24 

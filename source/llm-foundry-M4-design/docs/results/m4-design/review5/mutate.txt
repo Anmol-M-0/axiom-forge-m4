@@ -1,0 +1,8 @@
+by hand 46 | noticed by the cases 46  | by random32.py 25 | by the 3.1 generator 1
+automatic 637 | noticed by the cases 631  | by random32.py 472 | by the 3.1 generator 183
+NOT NOTICED BY CASES auto line 95: one higher: '0' 
+NOT NOTICED BY CASES auto line 274: one higher: '1' 
+NOT NOTICED BY CASES auto line 130: flipped: 'False' 
+NOT NOTICED BY CASES auto line 274: one higher: '1' 
+NOT NOTICED BY CASES auto line 84: flipped: 'False' 
+NOT NOTICED BY CASES auto line 240: one higher: '0' 

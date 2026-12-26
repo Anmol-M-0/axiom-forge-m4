@@ -1,0 +1,115 @@
+{
+  "project": "Axiom Forge",
+  "dataset_name": "numbers-elementary-number-theory",
+  "dataset_version": "0.1.0",
+  "generator_version": "axiom-forge-numbers-0.1.0",
+  "seed": 20261225,
+  "domain": "numbers",
+  "parameters": {
+    "max_number": 60,
+    "pair_limit": 15,
+    "surface_variants": 2,
+    "include_ood": true
+  },
+  "record_counts": {
+    "knowledge": 47,
+    "examples": 6366,
+    "sft_train": 4392,
+    "sft_by_split": {
+      "ood_composition": 120,
+      "ood_magnitude": 574,
+      "test": 770,
+      "train": 4392,
+      "validation": 510
+    }
+  },
+  "split_counts": {
+    "ood_composition": 120,
+    "ood_magnitude": 574,
+    "test": 770,
+    "train": 4392,
+    "validation": 510
+  },
+  "task_family_counts": {
+    "arithmetic": 1656,
+    "composed_grouping": 60,
+    "composed_schedule": 60,
+    "concept_definition": 40,
+    "coprime_relation": 28,
+    "counterexample": 20,
+    "divisibility": 1342,
+    "expanded_form": 122,
+    "factor_listing": 118,
+    "hcf": 270,
+    "hcf_lcm_identity": 240,
+    "inverse_arithmetic": 960,
+    "lcm": 270,
+    "parity": 122,
+    "place_value": 224,
+    "prime_classification": 636,
+    "prime_factorization": 118,
+    "rule_understanding": 20,
+    "word_hcf": 30,
+    "word_lcm": 30
+  },
+  "label_source": "versioned deterministic Python mathematical oracles and curated domain definitions",
+  "external_model_used": false,
+  "files": {
+    "knowledge.jsonl": {
+      "sha256": "360d1772920cf9679936036f12bc2409b31f822a9a497d68f8b7b5ce164f7d3c",
+      "bytes": 10524
+    },
+    "examples.jsonl": {
+      "sha256": "dd4bfaaa9f4f0f231d82a72f60f89626ad642f7a0f4c8333c7e305f67cce6894",
+      "bytes": 7740070
+    },
+    "sft.jsonl": {
+      "sha256": "d32c2e306f890b640a5052bb4cc436efb1ccccc18a3b5adf808c12efb830a077",
+      "bytes": 3481490
+    },
+    "coverage.json": {
+      "sha256": "419e42702b3c04f532b209853143005c33f526f6c594e7d9e9ab1d4a6851d7a1",
+      "bytes": 4292
+    },
+    "splits/ood_composition.jsonl": {
+      "sha256": "a9db4226292f8ced019dd8cf2b9616da14cc266b3a5bca2c2ba0963f46a1ed37",
+      "bytes": 245196
+    },
+    "splits/ood_composition.sft.jsonl": {
+      "sha256": "8dafe600af03caccee378480140b8d4ef5831f8b4985f5304f398e336fdec784",
+      "bytes": 140828
+    },
+    "splits/ood_magnitude.jsonl": {
+      "sha256": "d889e2fe49ffd47f5e3e25630bfe39889a35498d83d2cfba1be6a9e1c66e6a54",
+      "bytes": 737784
+    },
+    "splits/ood_magnitude.sft.jsonl": {
+      "sha256": "3593b561f306ad70b8c829215466d8938e9d467064b95b6c01322367692e3f23",
+      "bytes": 494862
+    },
+    "splits/test.jsonl": {
+      "sha256": "05a0f81a247eefbff908c56e063e0964213eb8f12f4d1f9aa1adce4f1ed93816",
+      "bytes": 900822
+    },
+    "splits/test.sft.jsonl": {
+      "sha256": "58eb51c95ce621571010923033713055b47a071b5be9695345ab3ada8ce34215",
+      "bytes": 599075
+    },
+    "splits/train.jsonl": {
+      "sha256": "55fd8836e1fc2ea02204788efd8e81ba957b84a61c438fa17b8e2a1eb47f939d",
+      "bytes": 5248324
+    },
+    "splits/train.sft.jsonl": {
+      "sha256": "d32c2e306f890b640a5052bb4cc436efb1ccccc18a3b5adf808c12efb830a077",
+      "bytes": 3481490
+    },
+    "splits/validation.jsonl": {
+      "sha256": "ff799a8d594e116fcb485cfdedd6c05af4dfe0f918e1ca716c15bdc90b9a639c",
+      "bytes": 607944
+    },
+    "splits/validation.sft.jsonl": {
+      "sha256": "6402800fa3aca769657501f1fc04fda8064ca6034cae29b7783879cca90bb839",
+      "bytes": 404403
+    }
+  }
+}

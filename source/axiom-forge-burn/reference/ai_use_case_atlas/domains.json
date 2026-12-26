@@ -1,0 +1,296 @@
+[
+  {
+    "domain_id": "personal_productivity",
+    "domain": "Personal productivity and everyday life",
+    "primary_users": "Individuals, families, freelancers",
+    "scope": "Help people understand information, plan daily life, create content, and complete low-risk personal workflows.",
+    "use_case_count": 24
+  },
+  {
+    "domain_id": "software_engineering",
+    "domain": "Software engineering and developer tools",
+    "primary_users": "Developers, engineering teams, platform teams",
+    "scope": "Assist or automate software lifecycle tasks while preserving review, testing, provenance, and secure execution.",
+    "use_case_count": 32
+  },
+  {
+    "domain_id": "it_operations",
+    "domain": "IT operations, SRE and enterprise infrastructure",
+    "primary_users": "SRE, IT service desks, platform and network operators",
+    "scope": "Predict, diagnose, route, and resolve infrastructure events with bounded, auditable automation.",
+    "use_case_count": 25
+  },
+  {
+    "domain_id": "enterprise_knowledge",
+    "domain": "Enterprise search, documents and knowledge work",
+    "primary_users": "Operations, analysts, executives, back-office teams",
+    "scope": "Turn fragmented enterprise records into traceable answers, decisions, and workflow outputs.",
+    "use_case_count": 24
+  },
+  {
+    "domain_id": "customer_service",
+    "domain": "Customer service and contact centres",
+    "primary_users": "Support agents, customers, service managers",
+    "scope": "Resolve customer needs across channels while escalating uncertainty, vulnerability, and exceptions to people.",
+    "use_case_count": 23
+  },
+  {
+    "domain_id": "sales_marketing",
+    "domain": "Sales, marketing and growth",
+    "primary_users": "Sales, marketing, revenue operations, product growth",
+    "scope": "Improve discovery, relevance, conversion, and retention without misleading customers or abusing personal data.",
+    "use_case_count": 30
+  },
+  {
+    "domain_id": "finance_accounting",
+    "domain": "Accounting, finance and controllership",
+    "primary_users": "Finance teams, accountants, founders, SMBs",
+    "scope": "Automate evidence-heavy financial operations while keeping ledgers deterministic, reconciled, and auditable.",
+    "use_case_count": 32
+  },
+  {
+    "domain_id": "banking_payments",
+    "domain": "Banking, lending and payments",
+    "primary_users": "Banks, fintechs, payment processors, borrowers",
+    "scope": "Improve payment reliability, risk assessment, servicing, and fraud operations with strong fairness and human review.",
+    "use_case_count": 25
+  },
+  {
+    "domain_id": "investment_wealth",
+    "domain": "Investing, markets and wealth management",
+    "primary_users": "Asset managers, advisers, institutions, investors",
+    "scope": "Support research and portfolio understanding; do not treat generated output as guaranteed predictions or personalised advice.",
+    "use_case_count": 24
+  },
+  {
+    "domain_id": "insurance",
+    "domain": "Insurance and risk services",
+    "primary_users": "Insurers, brokers, claims teams, policyholders",
+    "scope": "Accelerate underwriting and claims while preserving explainability, appeal, fraud safeguards, and human adjudication.",
+    "use_case_count": 22
+  },
+  {
+    "domain_id": "human_resources",
+    "domain": "Human resources and workforce",
+    "primary_users": "HR, managers, employees, recruiters",
+    "scope": "Support employees and HR operations; avoid automated decisions that determine employment outcomes without lawful basis and meaningful human oversight.",
+    "use_case_count": 24
+  },
+  {
+    "domain_id": "legal_compliance",
+    "domain": "Legal, governance and compliance",
+    "primary_users": "Legal teams, compliance, risk, auditors",
+    "scope": "Accelerate research and review with authoritative sources, jurisdiction checks, and qualified human sign-off.",
+    "use_case_count": 24
+  },
+  {
+    "domain_id": "healthcare_clinical",
+    "domain": "Healthcare and clinical operations",
+    "primary_users": "Clinicians, hospitals, clinics, patients, payers",
+    "scope": "Improve clinical workflow and access; clinical decisions require validated systems, local approvals, and qualified professionals.",
+    "use_case_count": 28
+  },
+  {
+    "domain_id": "pharma_biotech",
+    "domain": "Pharmaceuticals, biotech and life sciences",
+    "primary_users": "Researchers, labs, pharma, biotech, CROs",
+    "scope": "Use AI to accelerate discovery and development while validating findings experimentally and controlling biological safety.",
+    "use_case_count": 25
+  },
+  {
+    "domain_id": "education_learning",
+    "domain": "Education, training and learning",
+    "primary_users": "Students, educators, institutions, employers",
+    "scope": "Personalise learning, expand access, and reduce educator workload without replacing human safeguarding or fair assessment.",
+    "use_case_count": 25
+  },
+  {
+    "domain_id": "manufacturing",
+    "domain": "Manufacturing and industrial operations",
+    "primary_users": "Plants, factories, industrial engineers, quality teams",
+    "scope": "Combine sensor, vision, process, and optimisation systems to improve yield, uptime, quality, and worker safety.",
+    "use_case_count": 25
+  },
+  {
+    "domain_id": "supply_chain_procurement",
+    "domain": "Supply chain and procurement",
+    "primary_users": "Procurement, operations, suppliers, planners",
+    "scope": "Improve visibility and resilience across sourcing, inventory, fulfilment, and supplier networks.",
+    "use_case_count": 24
+  },
+  {
+    "domain_id": "retail_ecommerce",
+    "domain": "Retail and e-commerce",
+    "primary_users": "Retailers, marketplaces, brands, shoppers",
+    "scope": "Improve product discovery, merchandising, fulfilment, service, and loss prevention.",
+    "use_case_count": 25
+  },
+  {
+    "domain_id": "logistics_mobility",
+    "domain": "Transportation, logistics and mobility",
+    "primary_users": "Carriers, fleets, ports, transit, travellers",
+    "scope": "Optimise routing, fleet uptime, capacity, passenger experience, and safety.",
+    "use_case_count": 26
+  },
+  {
+    "domain_id": "agriculture_foodsystems",
+    "domain": "Agriculture, fisheries and food systems",
+    "primary_users": "Farmers, agribusiness, fisheries, food processors",
+    "scope": "Make farm and food decisions more timely through local data, sensing, forecast models, and accessible advice.",
+    "use_case_count": 26
+  },
+  {
+    "domain_id": "energy_utilities",
+    "domain": "Energy, power and utilities",
+    "primary_users": "Utilities, grid operators, generators, consumers",
+    "scope": "Balance generation and demand, improve reliability, and support safer infrastructure operations.",
+    "use_case_count": 25
+  },
+  {
+    "domain_id": "climate_environment",
+    "domain": "Climate, environment and conservation",
+    "primary_users": "Climate researchers, regulators, utilities, NGOs",
+    "scope": "Monitor complex earth systems, forecast hazards, and guide mitigation and adaptation.",
+    "use_case_count": 25
+  },
+  {
+    "domain_id": "government_public_services",
+    "domain": "Government and public administration",
+    "primary_users": "Citizens, civil servants, agencies, municipalities",
+    "scope": "Make public services more accessible and efficient while protecting rights, due process, privacy, and human review.",
+    "use_case_count": 25
+  },
+  {
+    "domain_id": "cybersecurity_trust_safety",
+    "domain": "Cybersecurity, digital trust and online safety",
+    "primary_users": "Security operations, trust and safety, platform teams",
+    "scope": "Detect and contain abuse and threats defensively; do not automate severe enforcement without review and appeal.",
+    "use_case_count": 25
+  },
+  {
+    "domain_id": "media_entertainment",
+    "domain": "Media, publishing and entertainment",
+    "primary_users": "Publishers, creators, studios, streamers, audiences",
+    "scope": "Create, localise, search, recommend, and protect media while respecting rights and provenance.",
+    "use_case_count": 26
+  },
+  {
+    "domain_id": "design_architecture_construction",
+    "domain": "Design, architecture and construction",
+    "primary_users": "Designers, architects, engineers, contractors, owners",
+    "scope": "Explore design spaces, catch coordination issues, improve constructability, and monitor projects.",
+    "use_case_count": 25
+  },
+  {
+    "domain_id": "science_research",
+    "domain": "Scientific research and discovery",
+    "primary_users": "Scientists, engineers, research institutions",
+    "scope": "Accelerate the scientific loop: observe, retrieve, hypothesise, design experiments, analyse, and validate.",
+    "use_case_count": 26
+  },
+  {
+    "domain_id": "robotics_physical_ai",
+    "domain": "Robotics and physical AI",
+    "primary_users": "Robot developers, industrial operators, service providers",
+    "scope": "Connect perception and planning to bounded physical action with robust fail-safes and safety engineering.",
+    "use_case_count": 25
+  },
+  {
+    "domain_id": "telecom_networking",
+    "domain": "Telecommunications and networking",
+    "primary_users": "Telecom operators, network engineers, subscribers",
+    "scope": "Optimise coverage, performance, reliability, and customer operations across dynamic networks.",
+    "use_case_count": 20
+  },
+  {
+    "domain_id": "real_estate_facilities",
+    "domain": "Real estate and facilities management",
+    "primary_users": "Property owners, brokers, facility managers, tenants",
+    "scope": "Improve property discovery, valuation support, maintenance, occupancy, and building operations.",
+    "use_case_count": 20
+  },
+  {
+    "domain_id": "hospitality_travel",
+    "domain": "Hospitality, tourism and travel",
+    "primary_users": "Hotels, airlines, destinations, travellers",
+    "scope": "Personalise discovery and service while coordinating capacity and disruption recovery.",
+    "use_case_count": 20
+  },
+  {
+    "domain_id": "food_restaurants",
+    "domain": "Food service and restaurants",
+    "primary_users": "Restaurants, caterers, food manufacturers, diners",
+    "scope": "Improve menu planning, food safety, procurement, staffing, and customer experience.",
+    "use_case_count": 20
+  },
+  {
+    "domain_id": "sports_fitness_wellness",
+    "domain": "Sports, fitness and wellness",
+    "primary_users": "Athletes, coaches, clubs, gyms, wellness providers",
+    "scope": "Support training and performance with individual consent, context, and appropriate clinical boundaries.",
+    "use_case_count": 20
+  },
+  {
+    "domain_id": "accessibility_language",
+    "domain": "Accessibility, language and inclusion",
+    "primary_users": "People with disabilities, multilingual communities, service providers",
+    "scope": "Remove communication and interface barriers without assuming needs or making sensitive inferences.",
+    "use_case_count": 20
+  },
+  {
+    "domain_id": "emergency_disaster",
+    "domain": "Emergency response and disaster management",
+    "primary_users": "Emergency services, communities, relief organisations",
+    "scope": "Improve early warning, situational awareness, and resource coordination with accountable human command.",
+    "use_case_count": 20
+  },
+  {
+    "domain_id": "mining_materials",
+    "domain": "Mining, metals and materials",
+    "primary_users": "Mining operators, geologists, processors, materials scientists",
+    "scope": "Improve exploration, extraction safety, equipment uptime, and materials performance.",
+    "use_case_count": 20
+  },
+  {
+    "domain_id": "aerospace_maritime_space",
+    "domain": "Aerospace, maritime and space",
+    "primary_users": "Airlines, aerospace firms, ship operators, space agencies",
+    "scope": "Support complex asset design, operations, inspection, navigation, and scientific interpretation.",
+    "use_case_count": 21
+  },
+  {
+    "domain_id": "nonprofit_development",
+    "domain": "Nonprofits, humanitarian aid and development",
+    "primary_users": "NGOs, foundations, aid agencies, social enterprises",
+    "scope": "Improve programme targeting, delivery, monitoring, and accountability without reducing people to opaque scores.",
+    "use_case_count": 20
+  },
+  {
+    "domain_id": "insurance_safety_quality",
+    "domain": "Quality, inspection and assurance across sectors",
+    "primary_users": "Quality teams, auditors, regulators, operators",
+    "scope": "Detect defects, deviations, and process risk across products and services.",
+    "use_case_count": 15
+  },
+  {
+    "domain_id": "ai_infrastructure",
+    "domain": "AI infrastructure, model development and operations",
+    "primary_users": "AI labs, model builders, platform teams, application developers",
+    "scope": "Build, train, evaluate, serve, govern, and improve AI systems themselves.",
+    "use_case_count": 40
+  },
+  {
+    "domain_id": "commerce_small_business",
+    "domain": "Small business and professional services",
+    "primary_users": "SMBs, consultants, accountants, agencies, independent operators",
+    "scope": "Give smaller teams access to back-office, sales, planning, and service automation without enterprise-scale infrastructure.",
+    "use_case_count": 24
+  },
+  {
+    "domain_id": "defence_resilience",
+    "domain": "Defence support and national resilience",
+    "primary_users": "Public agencies, logistics, infrastructure operators",
+    "scope": "Prioritise non-lethal support, maintenance, logistics, cyber defence, medical readiness, and resilience.",
+    "use_case_count": 15
+  }
+]

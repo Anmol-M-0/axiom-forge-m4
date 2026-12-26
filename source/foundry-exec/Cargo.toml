@@ -1,0 +1,16 @@
+[package]
+name = "foundry-exec"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+description = "M4 stage 1: exact checker and executor for the M4 rule language 3.4. No model, no dependencies."
+license = "MIT"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[profile.release]
+overflow-checks = true
+
+[profile.test]
+opt-level = 1

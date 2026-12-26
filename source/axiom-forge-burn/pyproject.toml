@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "axiom-forge"
+version = "0.2.1"
+description = "Deterministic, coverage-driven synthetic knowledge and training-data generator"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Axiom Forge contributors"}]
+dependencies = []
+
+[project.optional-dependencies]
+dev = []
+formats = ["pyarrow>=15"]
+research = ["torch>=2.2"]
+
+[project.scripts]
+axiom-forge = "axiom_forge.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

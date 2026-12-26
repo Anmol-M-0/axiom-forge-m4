@@ -1,0 +1,19 @@
+{
+  "experiment": "axiom-forge-burn-shared-operators",
+  "status": "proposed; not frozen and not run beyond a smoke test on train and validation",
+  "project_version": "0.3.0",
+  "burn_version": "0.22.1",
+  "backend": "flex",
+  "epochs": 30,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "patience": 6,
+  "arms": [
+    { "name": "S0_shared_answer_only", "encoder": "shared", "trace_weight": 0.0 },
+    { "name": "S1_shared_intermediate_supervision", "encoder": "shared", "trace_weight": 0.25 }
+  ],
+  "recipe": 2,
+  "compared_with": "B0 and B1 of configs/burn-m1b-r2.json: same data, losses, answer decoder, optimizer and budget; 1,944,508 parameters against 2,011,868",
+  "model_selection": "validation_composite_loss_only",
+  "sealed_splits": ["test", "ood_composition", "ood_magnitude", "ood_combined", "ood_composition_balanced_diagnostic"]
+}

@@ -1,0 +1,15 @@
+lgvec 0 0 50 s program right: seen 1.0 new 0.72
+lgvec 0 1 50 s program right: seen 1.0 new 0.907
+lgvec 0 2 49 s program right: seen 1.0 new 0.89
+lgvec 0 3 45 s program right: seen 1.0 new 0.785
+lgvec 0 4 35 s program right: seen 1.0 new 0.778
+lgvec 1 0 50 s program right: seen 1.0 new 0.904
+lgvec 1 1 46 s program right: seen 1.0 new 0.767
+lgvec 1 2 46 s program right: seen 1.0 new 0.745
+lgvec 1 3 46 s program right: seen 1.0 new 0.785
+lgvec 1 4 35 s program right: seen 1.0 new 0.746
+lgvec 2 0 51 s program right: seen 1.0 new 1.0
+lgvec 2 1 45 s program right: seen 1.0 new 0.943
+lgvec 2 2 46 s program right: seen 1.0 new 0.89
+lgvec 2 3 44 s program right: seen 1.0 new 0.785
+lgvec 2 4 34 s program right: seen 1.0 new 0.778

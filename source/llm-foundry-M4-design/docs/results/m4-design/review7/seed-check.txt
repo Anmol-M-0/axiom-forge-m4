@@ -1,0 +1,15 @@
+ok  the expected totals -> passes
+ok  a line that cannot be read -> fails: 1 rows not read: wrong shape
+ok  a family nobody knows -> fails: 1 rows not read: rankng
+ok  one row missing -> fails: ranking: (rows, ties) (7559, 12), expected (7560, 12)
+ok  a family missing -> fails: tree_branch: (rows, ties) (0, 0), expected (7417, 0)
+ok  one tie fewer -> fails: ranking: (rows, ties) (7560, 11), expected (7560, 12)
+ok  one wrong answer -> fails: ranking: 1 rows with another outcome
+ok  the second method disagrees once -> fails: ranking: 1 rows differ from the second method
+ok  a fifth wrong label -> fails: labels that differ: 1 not known before, 0 known ones not seen
+ok  another wrong label instead of a known one -> fails: labels that differ: 1 not known before, 1 known ones not seen
+ok  no rows at all -> fails: binary_gate: (rows, ties) (0, 0), expected (7560, 0)
+ok  made-up rows, no totals to compare -> exit code 2
+ok  one good row and 1,000 lines of garbage -> exit code 1
+ok  every label moved to another option -> exit code 1
+all as they should be

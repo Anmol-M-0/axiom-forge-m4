@@ -1,0 +1,64 @@
+{
+  "manifest_schema": "axiom.capability-manifest.v1",
+  "model_id": "axiom-number-theory-burn-m1b",
+  "project_version": "0.3.0",
+  "framework": {
+    "name": "Burn",
+    "version": "0.22.1",
+    "backend": "Flex",
+    "device_mode": "CPU",
+    "minimum_rust_version": "1.95"
+  },
+  "domain": "number_theory",
+  "input_contract": {
+    "mode": "formal_expression_ast",
+    "numeric_leaf_type": "u64",
+    "maximum_ast_nodes": 15,
+    "maximum_decimal_digits_per_leaf": 20,
+    "accepted_operators": [
+      "GCD",
+      "LCM",
+      "COPRIME",
+      "DIVIDES",
+      "PHI",
+      "TAU",
+      "SIGMA",
+      "OMEGA",
+      "BIGOMEGA",
+      "ISPRIME"
+    ],
+    "natural_language_reader": "not_implemented",
+    "malformed_inputs_reach_neural_network": false
+  },
+  "learning_contract": {
+    "training_scenarios": "well_formed_mathematically_valid_number_theory_expressions_only",
+    "negative_or_malformed_training_examples": false,
+    "valid_zero_valued_targets_are_permitted": true,
+    "answer_decoder": "autoregressive_decimal_digits_with_eos",
+    "auxiliary_objective": "intermediate_operation_node_values",
+    "loss": "masked_token_cross_entropy",
+    "oracle_targets_are_model_inputs": false,
+    "architecture": "fixed-slot typed AST MLP encoder with autoregressive decimal MLP decoder and auxiliary intermediate-operation-value head"
+  },
+  "capabilities": {
+    "primitive_operator_learning": "pending_burn_training_and_evaluation",
+    "compositional_generalization": "pending_burn_training_and_evaluation",
+    "magnitude_generalization": "pending_burn_training_and_evaluation",
+    "intermediate_derivation_prediction": "pending_burn_training_and_evaluation",
+    "natural_language_understanding": "unsupported_in_this_milestone",
+    "interactive_clarification": "unsupported_in_this_milestone",
+    "proof_certificate_generation": "not_implemented"
+  },
+  "reliability": {
+    "exact_oracle": "independent_rust_implementation",
+    "output_grammar_constrained": true,
+    "sequence_probability_calibrated_for_answer_correctness": false,
+    "post_generation_oracle_check": "required_for_verified_output"
+  },
+  "limitations": [
+    "The Burn M1b model is a fixed-slot AST MLP research baseline, not a Transformer or the final Axiom Model architecture.",
+    "No Burn compile or training run is claimed until executed with a Rust toolchain.",
+    "A supported operator list does not imply validated competence for every composition.",
+    "No claim of an internally recovered mathematical world representation is made."
+  ]
+}

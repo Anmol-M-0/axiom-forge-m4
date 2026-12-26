@@ -1,0 +1,27 @@
+scratch 51.8 31 70
+scratchdrop5 64.4 37 96
+scratchdrop6 64.4 37 96
+lgdrop 67.5 17 100
+param word present: {'cap': 10, 'floor': 10, 'near': 10} leaks in max/min []
+naive bayes wordings right 35 /50 {'max': 2, 'min': 4, 'cap': 9, 'floor': 10, 'near': 10} [('max', 1), ('max', 2), ('max', 3), ('min', 2), ('max', 4), ('max', 5), ('min', 4), ('min', 5), ('cap', 5), ('max', 7), ('min', 7), ('max', 8), ('max', 9), ('min', 8), ('min', 9)]
+keyword + naive bayes for max/min wordings right 42 /50 {'max': 2, 'min': 10, 'cap': 10, 'floor': 10, 'near': 10} [('max', 1), ('max', 2), ('max', 3), ('max', 4), ('max', 5), ('max', 7), ('max', 8), ('max', 9)]
+keyword + always max wordings right 40 /50 {'max': 10, 'min': 0, 'cap': 10, 'floor': 10, 'near': 10} [('min', 0), ('min', 1), ('min', 2), ('min', 3), ('min', 4), ('min', 5), ('min', 6), ('min', 7), ('min', 8), ('min', 9)]
+same row weighting [('naive bayes', np.float64(67.5)), ('keyword + naive bayes for max/min', np.float64(83.4)), ('keyword + always max', np.float64(76.7))]
+reader by op {'floor': np.float64(93.0), 'min': np.float64(73.3), 'cap': np.float64(88.9), 'near': np.float64(96.4), 'max': np.float64(66.1)}
+agree 0.7547916666666666 wrong 0.042782224675683156 n wrong 155
+agreed-wrong wordings Counter({('max', 5): 106, ('min', 8): 22, ('min', 7): 19, ('max', 8): 8}) ['return the top value', 'give me the number that no other option is below', 'prefer less over more: choose the extreme', 'prefer more over less: choose the extreme']
+cluster bootstrap coverage [0.637 0.864] wrong|agree [0.002 0.112]
+reader acc by wording 0.837173708952127 [0.744 0.917]
+single reader, oracle pooled threshold, coverage 0.75 wrong [0.077 0.078 0.029]
+cross-fold thr target 0.043 answers 0.296 wrong 0.105
+cross-fold thr target 0.05 answers 0.425 wrong 0.082
+disagree 1177 right reading among candidates 0.686
+per-fold agree cov/wrong [(np.float64(0.72), np.float64(0.0)), (np.float64(0.62), np.float64(0.0)), (np.float64(0.86), np.float64(0.129)), (np.float64(0.81), np.float64(0.025)), (np.float64(0.78), np.float64(0.04))]
+max agree 0.72 wrong|agree 0.163
+min agree 0.64 wrong|agree 0.058
+cap agree 0.76 wrong|agree 0.0
+floor agree 0.79 wrong|agree 0.0
+near agree 0.89 wrong|agree 0.0
+180 answered: upper95 one-sided for 9 wrong 0.086 max wrong with upper<=5% 3
+pass prob if true rate 7%, 8% [0.18, 0.08]
+float ordinal 59.99999999999999

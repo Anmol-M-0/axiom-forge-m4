@@ -1,0 +1,16 @@
+requests 1000000, parts the same: 4 of 4
+ 415045 Ok
+ 236293 Tie
+ 151724 NoneFeasible
+  91493 BadInput
+  34090 BadProgram
+  19769 Missing
+  12492 Duplicate
+  12031 NoBand
+   6644 NoPath
+   6178 TypeError
+   4802 DivByZero
+   3767 TooLarge
+   2806 OverBudget
+   2481 NegativeCost
+    385 Overflow

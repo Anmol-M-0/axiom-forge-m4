@@ -1,0 +1,52 @@
+{
+  "cluster_macro_orderless_accuracy": 0.2,
+  "cluster_macro_paired_difference": 0.30869565217391304,
+  "cluster_macro_transformer_accuracy": 0.508695652173913,
+  "operand_group_clusters": 230,
+  "paired_cluster_bootstrap_95_ci": [
+    0.24782608695652175,
+    0.37246376811594206
+  ],
+  "positive_gate": {
+    "accuracy_at_least_0_60": false,
+    "advantage_at_least_0_10": true,
+    "ci_lower_above_zero": true
+  },
+  "positive_gate_passed": false,
+  "prediction_diversity_guard_passed": false,
+  "seeds": {
+    "20261225": {
+      "count": 256,
+      "orderless_accuracy": 0.18359375,
+      "paired_difference": 0.328125,
+      "prediction_collapsed": true,
+      "top_prediction_share": 1.0,
+      "top_transformer_prediction": "1",
+      "transformer_accuracy": 0.51171875,
+      "unique_transformer_predictions": 1
+    },
+    "20261226": {
+      "count": 256,
+      "orderless_accuracy": 0.1953125,
+      "paired_difference": 0.31640625,
+      "prediction_collapsed": true,
+      "top_prediction_share": 1.0,
+      "top_transformer_prediction": "1",
+      "transformer_accuracy": 0.51171875,
+      "unique_transformer_predictions": 1
+    },
+    "20261227": {
+      "count": 256,
+      "orderless_accuracy": 0.19140625,
+      "paired_difference": 0.3203125,
+      "prediction_collapsed": true,
+      "top_prediction_share": 1.0,
+      "top_transformer_prediction": "1",
+      "transformer_accuracy": 0.51171875,
+      "unique_transformer_predictions": 1
+    }
+  },
+  "split": "ood_composition",
+  "unique_examples": 256,
+  "warning": "This compares only the common sampled evaluation cases. The model's prediction-collapse guard is mandatory; an apparent advantage over a weak baseline is not evidence if the model emits a constant answer."
+}

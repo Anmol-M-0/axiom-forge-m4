@@ -1,0 +1,12 @@
+run new-nothp-5-1798056683314 -> /tmp/fedora-0/s/809255496724/scratchpad/bench-out/m3/runs/new-nothp-5-1798056683314
+data: train 59081, val 876, temp 1681, conf 3271, risk 3259, test 4104, ood 4018 (seed-v1.1.0-resplit-1); overlap audit clean
+model: set scorer, 216512 parameters, vocab 512; ready in 2.3s
+step     5  loss 1.7864  5642 tok/s  1768 ms/step  mem 347.6 MiB
+step    10  loss 1.4730  6036 tok/s  1393 ms/step  mem 348.4 MiB
+step    15  loss 1.5182  6151 tok/s  1260 ms/step  mem 348.5 MiB
+step    20  loss 1.6512  5863 tok/s  1354 ms/step  mem 349.3 MiB
+step    25  loss 1.4904  5808 tok/s  1369 ms/step  mem 348.5 MiB
+step    25  val macro 40.9%  nll 1.507  (abstention 100.0%, binary_gate 65.0%, constrained_choice 61.0%, domain_routing 22.0%, graph_navigation 71.0%, mcq_grounded 33.3%, numeric_choice 18.0%, ordinal_score 37.0%, ranking 18.0%, tree_branch 35.0%)
+done in 49s (training 34s), peak RSS 1.2 GiB
+
+run directory: /tmp/fedora-0/s/809255496724/scratchpad/bench-out/m3/runs/new-nothp-5-1798056683314

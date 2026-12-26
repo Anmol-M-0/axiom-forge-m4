@@ -1,0 +1,972 @@
+{
+  "metrics": {
+    "by_template_family": {
+      "omega_gcd": {
+        "count": 25,
+        "exact_match": 0.32,
+        "mean_absolute_error": 0.72,
+        "valid_integer_rate": 1.0
+      },
+      "phi_gcd": {
+        "count": 66,
+        "exact_match": 0.12121212121212122,
+        "mean_absolute_error": 7.090909090909091,
+        "valid_integer_rate": 1.0
+      },
+      "tau_phi": {
+        "count": 26,
+        "exact_match": 0.038461538461538464,
+        "mean_absolute_error": 3.9615384615384617,
+        "valid_integer_rate": 1.0
+      }
+    },
+    "constant_one_baseline_accuracy": 0.1452991452991453,
+    "count": 117,
+    "exact_match": 0.1452991452991453,
+    "mean_absolute_error": 5.034188034188034,
+    "prediction_diversity": {
+      "top_prediction": "1",
+      "top_prediction_share": 1.0,
+      "unique_values": 1
+    },
+    "valid_integer_rate": 1.0
+  },
+  "predictions": [
+    {
+      "correct": false,
+      "example_id": "NTB-28ee402b1adf09443cab",
+      "expression": "OMEGA(GCD(13,18))",
+      "prediction": "1",
+      "target": "0",
+      "template_family": "omega_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-069930cebfb777753fd4",
+      "expression": "OMEGA(GCD(25,28))",
+      "prediction": "1",
+      "target": "0",
+      "template_family": "omega_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-808d5ddcf75af2f86213",
+      "expression": "OMEGA(GCD(35,58))",
+      "prediction": "1",
+      "target": "0",
+      "template_family": "omega_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-88261f9d2d939a87a4cd",
+      "expression": "OMEGA(GCD(38,47))",
+      "prediction": "1",
+      "target": "0",
+      "template_family": "omega_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-ed7950d33bacc5c40d61",
+      "expression": "OMEGA(GCD(47,49))",
+      "prediction": "1",
+      "target": "0",
+      "template_family": "omega_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-a21d8b3dddaa41a84a0d",
+      "expression": "OMEGA(GCD(5,9))",
+      "prediction": "1",
+      "target": "0",
+      "template_family": "omega_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-5c0d89718dd3b4f0f232",
+      "expression": "OMEGA(GCD(7,48))",
+      "prediction": "1",
+      "target": "0",
+      "template_family": "omega_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-f733119598cbdf476c27",
+      "expression": "OMEGA(GCD(8,19))",
+      "prediction": "1",
+      "target": "0",
+      "template_family": "omega_gcd"
+    },
+    {
+      "correct": true,
+      "example_id": "NTB-75dd275ee3ebcb030199",
+      "expression": "OMEGA(GCD(18,58))",
+      "prediction": "1",
+      "target": "1",
+      "template_family": "omega_gcd"
+    },
+    {
+      "correct": true,
+      "example_id": "NTB-d5d9c1810db4783b18c6",
+      "expression": "OMEGA(GCD(19,57))",
+      "prediction": "1",
+      "target": "1",
+      "template_family": "omega_gcd"
+    },
+    {
+      "correct": true,
+      "example_id": "NTB-efcb5da5a856959e7510",
+      "expression": "OMEGA(GCD(2,40))",
+      "prediction": "1",
+      "target": "1",
+      "template_family": "omega_gcd"
+    },
+    {
+      "correct": true,
+      "example_id": "NTB-2fffb549d05bd830c71d",
+      "expression": "OMEGA(GCD(27,57))",
+      "prediction": "1",
+      "target": "1",
+      "template_family": "omega_gcd"
+    },
+    {
+      "correct": true,
+      "example_id": "NTB-7ba7bcf9b24862e61a06",
+      "expression": "OMEGA(GCD(4,38))",
+      "prediction": "1",
+      "target": "1",
+      "template_family": "omega_gcd"
+    },
+    {
+      "correct": true,
+      "example_id": "NTB-f93e9c4e6fff6105521d",
+      "expression": "OMEGA(GCD(44,46))",
+      "prediction": "1",
+      "target": "1",
+      "template_family": "omega_gcd"
+    },
+    {
+      "correct": true,
+      "example_id": "NTB-170eebe7839d113ffc40",
+      "expression": "OMEGA(GCD(45,55))",
+      "prediction": "1",
+      "target": "1",
+      "template_family": "omega_gcd"
+    },
+    {
+      "correct": true,
+      "example_id": "NTB-c1f2a3ef9158e7c1a379",
+      "expression": "OMEGA(GCD(5,50))",
+      "prediction": "1",
+      "target": "1",
+      "template_family": "omega_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-9b2a12508fd5e5aef79b",
+      "expression": "OMEGA(GCD(12,36))",
+      "prediction": "1",
+      "target": "2",
+      "template_family": "omega_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-5fc9c805631ab820b742",
+      "expression": "OMEGA(GCD(14,42))",
+      "prediction": "1",
+      "target": "2",
+      "template_family": "omega_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-290edfb6e8f2ea7bc8ca",
+      "expression": "OMEGA(GCD(18,30))",
+      "prediction": "1",
+      "target": "2",
+      "template_family": "omega_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-e476f62632556bdbdc5d",
+      "expression": "OMEGA(GCD(18,48))",
+      "prediction": "1",
+      "target": "2",
+      "template_family": "omega_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-721cbf9b525d34d319a5",
+      "expression": "OMEGA(GCD(21,42))",
+      "prediction": "1",
+      "target": "2",
+      "template_family": "omega_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-55d450c08f95247e09fc",
+      "expression": "OMEGA(GCD(36,60))",
+      "prediction": "1",
+      "target": "2",
+      "template_family": "omega_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-bb536fd3ed59a5ed30fe",
+      "expression": "OMEGA(GCD(40,50))",
+      "prediction": "1",
+      "target": "2",
+      "template_family": "omega_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-8d343d1c5803d5673941",
+      "expression": "OMEGA(GCD(6,54))",
+      "prediction": "1",
+      "target": "2",
+      "template_family": "omega_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-eb0db7e55c22f198b859",
+      "expression": "OMEGA(GCD(30,60))",
+      "prediction": "1",
+      "target": "3",
+      "template_family": "omega_gcd"
+    },
+    {
+      "correct": true,
+      "example_id": "NTB-6b440423456ee2a645c6",
+      "expression": "PHI(GCD(13,27))",
+      "prediction": "1",
+      "target": "1",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": true,
+      "example_id": "NTB-34dc8948f4bedf288380",
+      "expression": "PHI(GCD(13,29))",
+      "prediction": "1",
+      "target": "1",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": true,
+      "example_id": "NTB-ca354a8f1c56fc07493e",
+      "expression": "PHI(GCD(23,35))",
+      "prediction": "1",
+      "target": "1",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": true,
+      "example_id": "NTB-8f907c8de9443091966a",
+      "expression": "PHI(GCD(3,49))",
+      "prediction": "1",
+      "target": "1",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": true,
+      "example_id": "NTB-8c6aa23c44554baeb95f",
+      "expression": "PHI(GCD(47,54))",
+      "prediction": "1",
+      "target": "1",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": true,
+      "example_id": "NTB-82decc9e91184963e57d",
+      "expression": "PHI(GCD(49,59))",
+      "prediction": "1",
+      "target": "1",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": true,
+      "example_id": "NTB-12e96bff37c270fbb7d4",
+      "expression": "PHI(GCD(5,27))",
+      "prediction": "1",
+      "target": "1",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": true,
+      "example_id": "NTB-b948c463269eff0bc111",
+      "expression": "PHI(GCD(9,19))",
+      "prediction": "1",
+      "target": "1",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-8fa9203b0ef17319fa0a",
+      "expression": "PHI(GCD(12,51))",
+      "prediction": "1",
+      "target": "2",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-0eddebd67f091640ffe3",
+      "expression": "PHI(GCD(21,30))",
+      "prediction": "1",
+      "target": "2",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-3806a87d89faf57defbf",
+      "expression": "PHI(GCD(21,54))",
+      "prediction": "1",
+      "target": "2",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-5dcc54742123a042798f",
+      "expression": "PHI(GCD(3,24))",
+      "prediction": "1",
+      "target": "2",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-97e85b438d0fd136b3c3",
+      "expression": "PHI(GCD(3,9))",
+      "prediction": "1",
+      "target": "2",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-e00acf43b866d11214d9",
+      "expression": "PHI(GCD(33,57))",
+      "prediction": "1",
+      "target": "2",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-e9a1007c377566a143bb",
+      "expression": "PHI(GCD(4,52))",
+      "prediction": "1",
+      "target": "2",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-9336693cf0d287bf1e58",
+      "expression": "PHI(GCD(8,36))",
+      "prediction": "1",
+      "target": "2",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-f42f903e111e5f297bab",
+      "expression": "PHI(GCD(10,15))",
+      "prediction": "1",
+      "target": "4",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-d82485d5a84efabae759",
+      "expression": "PHI(GCD(10,25))",
+      "prediction": "1",
+      "target": "4",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-3026ed777980c4a49baf",
+      "expression": "PHI(GCD(16,24))",
+      "prediction": "1",
+      "target": "4",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-12e9224a745564380233",
+      "expression": "PHI(GCD(16,56))",
+      "prediction": "1",
+      "target": "4",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-761b8f81d7add8fe160b",
+      "expression": "PHI(GCD(25,45))",
+      "prediction": "1",
+      "target": "4",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-45d47b811526fc628964",
+      "expression": "PHI(GCD(40,48))",
+      "prediction": "1",
+      "target": "4",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-7fcf65097c5637db92e1",
+      "expression": "PHI(GCD(8,16))",
+      "prediction": "1",
+      "target": "4",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-58fba424e7998cf30bf1",
+      "expression": "PHI(GCD(8,48))",
+      "prediction": "1",
+      "target": "4",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-34df1235a68986be95ef",
+      "expression": "PHI(GCD(18,27))",
+      "prediction": "1",
+      "target": "6",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-5dd1ca1d99dde5dff263",
+      "expression": "PHI(GCD(28,49))",
+      "prediction": "1",
+      "target": "6",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-b6f68b49dfb873399672",
+      "expression": "PHI(GCD(35,49))",
+      "prediction": "1",
+      "target": "6",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-5a052139067d586abd1b",
+      "expression": "PHI(GCD(42,49))",
+      "prediction": "1",
+      "target": "6",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-58e9be2bce87f8480d41",
+      "expression": "PHI(GCD(45,54))",
+      "prediction": "1",
+      "target": "6",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-eeb23001559a8595c1cc",
+      "expression": "PHI(GCD(7,21))",
+      "prediction": "1",
+      "target": "6",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-2f82d7d7e748c1813b64",
+      "expression": "PHI(GCD(7,56))",
+      "prediction": "1",
+      "target": "6",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-2c7a85045de1b568babc",
+      "expression": "PHI(GCD(9,45))",
+      "prediction": "1",
+      "target": "6",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-12284a9818cc15b108d1",
+      "expression": "PHI(GCD(15,60))",
+      "prediction": "1",
+      "target": "8",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-f1edd799929ae26ff0d8",
+      "expression": "PHI(GCD(16,32))",
+      "prediction": "1",
+      "target": "8",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-13bdd307c95feb638920",
+      "expression": "PHI(GCD(16,48))",
+      "prediction": "1",
+      "target": "8",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-24acb8c79a4e64bbcf34",
+      "expression": "PHI(GCD(20,40))",
+      "prediction": "1",
+      "target": "8",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-bc7cc80d752254511c0d",
+      "expression": "PHI(GCD(20,60))",
+      "prediction": "1",
+      "target": "8",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-37025982dbdfc8d79e31",
+      "expression": "PHI(GCD(30,45))",
+      "prediction": "1",
+      "target": "8",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-603b81badf67e4fd8437",
+      "expression": "PHI(GCD(40,60))",
+      "prediction": "1",
+      "target": "8",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-4924cf1998ac47f0904b",
+      "expression": "PHI(GCD(45,60))",
+      "prediction": "1",
+      "target": "8",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-d2810a3a2eddb323ab36",
+      "expression": "PHI(GCD(11,22))",
+      "prediction": "1",
+      "target": "10",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-3920573b675cb11ef898",
+      "expression": "PHI(GCD(11,33))",
+      "prediction": "1",
+      "target": "10",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-f13a66a79910daa9ebf2",
+      "expression": "PHI(GCD(11,55))",
+      "prediction": "1",
+      "target": "10",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-2b244d9008739a7ba5e6",
+      "expression": "PHI(GCD(22,33))",
+      "prediction": "1",
+      "target": "10",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-cb0c90ee29c5665e6043",
+      "expression": "PHI(GCD(22,44))",
+      "prediction": "1",
+      "target": "10",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-02011f8083390e197c82",
+      "expression": "PHI(GCD(22,55))",
+      "prediction": "1",
+      "target": "10",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-5073ee063566eb33992b",
+      "expression": "PHI(GCD(33,55))",
+      "prediction": "1",
+      "target": "10",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-61eb49d58363eea278e0",
+      "expression": "PHI(GCD(44,55))",
+      "prediction": "1",
+      "target": "10",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-77751ae19f9bc715396f",
+      "expression": "PHI(GCD(13,26))",
+      "prediction": "1",
+      "target": "12",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-e005065ba32e00778d4a",
+      "expression": "PHI(GCD(13,39))",
+      "prediction": "1",
+      "target": "12",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-438ddec03c6c293e8343",
+      "expression": "PHI(GCD(13,52))",
+      "prediction": "1",
+      "target": "12",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-693be75ee3983eefb6b1",
+      "expression": "PHI(GCD(21,42))",
+      "prediction": "1",
+      "target": "12",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-c25b83abc1fce4efa0da",
+      "expression": "PHI(GCD(26,39))",
+      "prediction": "1",
+      "target": "12",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-868591982f3ae3752f54",
+      "expression": "PHI(GCD(26,52))",
+      "prediction": "1",
+      "target": "12",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-6655332f82cfb4967767",
+      "expression": "PHI(GCD(28,56))",
+      "prediction": "1",
+      "target": "12",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-4a3909200de720acf6a3",
+      "expression": "PHI(GCD(39,52))",
+      "prediction": "1",
+      "target": "12",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-3969c2eff1179cd1c137",
+      "expression": "PHI(GCD(17,34))",
+      "prediction": "1",
+      "target": "16",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-534612c8feb2ccc0b99b",
+      "expression": "PHI(GCD(17,51))",
+      "prediction": "1",
+      "target": "16",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-d00710ef25a54f020ee8",
+      "expression": "PHI(GCD(34,51))",
+      "prediction": "1",
+      "target": "16",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-0a5be19851a9faaafd1e",
+      "expression": "PHI(GCD(19,38))",
+      "prediction": "1",
+      "target": "18",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-490e311b6adb15eda154",
+      "expression": "PHI(GCD(19,57))",
+      "prediction": "1",
+      "target": "18",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-c64b8cc657b1990b13f6",
+      "expression": "PHI(GCD(27,54))",
+      "prediction": "1",
+      "target": "18",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-fdd9d0a3df6944301f8e",
+      "expression": "PHI(GCD(38,57))",
+      "prediction": "1",
+      "target": "18",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-5dbd70ffdc07427fbda0",
+      "expression": "PHI(GCD(25,50))",
+      "prediction": "1",
+      "target": "20",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-761bd0cac18b3c08719a",
+      "expression": "PHI(GCD(23,46))",
+      "prediction": "1",
+      "target": "22",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-7f884496357727319a37",
+      "expression": "PHI(GCD(29,58))",
+      "prediction": "1",
+      "target": "28",
+      "template_family": "phi_gcd"
+    },
+    {
+      "correct": true,
+      "example_id": "NTB-1868c7d5edadbb9fa756",
+      "expression": "TAU(PHI(2))",
+      "prediction": "1",
+      "target": "1",
+      "template_family": "tau_phi"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-14b81bb7aef5aa36320f",
+      "expression": "TAU(PHI(3))",
+      "prediction": "1",
+      "target": "2",
+      "template_family": "tau_phi"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-a019725470976c04ef5a",
+      "expression": "TAU(PHI(4))",
+      "prediction": "1",
+      "target": "2",
+      "template_family": "tau_phi"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-acb7f330507eeafe1cd9",
+      "expression": "TAU(PHI(6))",
+      "prediction": "1",
+      "target": "2",
+      "template_family": "tau_phi"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-4ce0c2a83b32b5375fef",
+      "expression": "TAU(PHI(10))",
+      "prediction": "1",
+      "target": "3",
+      "template_family": "tau_phi"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-65f03eeb37f16e8af420",
+      "expression": "TAU(PHI(12))",
+      "prediction": "1",
+      "target": "3",
+      "template_family": "tau_phi"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-f123a114fcbaad301a2d",
+      "expression": "TAU(PHI(5))",
+      "prediction": "1",
+      "target": "3",
+      "template_family": "tau_phi"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-f332352f4df6018925e7",
+      "expression": "TAU(PHI(8))",
+      "prediction": "1",
+      "target": "3",
+      "template_family": "tau_phi"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-1cd69741dc434408594c",
+      "expression": "TAU(PHI(15))",
+      "prediction": "1",
+      "target": "4",
+      "template_family": "tau_phi"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-ce1d0fd57eecf4058277",
+      "expression": "TAU(PHI(18))",
+      "prediction": "1",
+      "target": "4",
+      "template_family": "tau_phi"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-5e1de4ea45cf822ef736",
+      "expression": "TAU(PHI(20))",
+      "prediction": "1",
+      "target": "4",
+      "template_family": "tau_phi"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-28c134adf3180e13f7da",
+      "expression": "TAU(PHI(47))",
+      "prediction": "1",
+      "target": "4",
+      "template_family": "tau_phi"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-f7287bd30de14068ad5f",
+      "expression": "TAU(PHI(32))",
+      "prediction": "1",
+      "target": "5",
+      "template_family": "tau_phi"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-b22486a6bdf3c3b03d3e",
+      "expression": "TAU(PHI(40))",
+      "prediction": "1",
+      "target": "5",
+      "template_family": "tau_phi"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-4a827775a10991c8b245",
+      "expression": "TAU(PHI(48))",
+      "prediction": "1",
+      "target": "5",
+      "template_family": "tau_phi"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-33f512c082156168a45b",
+      "expression": "TAU(PHI(60))",
+      "prediction": "1",
+      "target": "5",
+      "template_family": "tau_phi"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-be13bb68d4ab449724b0",
+      "expression": "TAU(PHI(13))",
+      "prediction": "1",
+      "target": "6",
+      "template_family": "tau_phi"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-ba5e42ce395c68a42c95",
+      "expression": "TAU(PHI(21))",
+      "prediction": "1",
+      "target": "6",
+      "template_family": "tau_phi"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-8137a367302e3b0895f6",
+      "expression": "TAU(PHI(26))",
+      "prediction": "1",
+      "target": "6",
+      "template_family": "tau_phi"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-20ed498160ca4c02bf88",
+      "expression": "TAU(PHI(58))",
+      "prediction": "1",
+      "target": "6",
+      "template_family": "tau_phi"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-fc168d06113de4d6ab21",
+      "expression": "TAU(PHI(41))",
+      "prediction": "1",
+      "target": "8",
+      "template_family": "tau_phi"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-6aa05b01deac368aa835",
+      "expression": "TAU(PHI(43))",
+      "prediction": "1",
+      "target": "8",
+      "template_family": "tau_phi"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-ac85e0e95c9bec0c30d7",
+      "expression": "TAU(PHI(49))",
+      "prediction": "1",
+      "target": "8",
+      "template_family": "tau_phi"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-db745c6a02940e95c126",
+      "expression": "TAU(PHI(52))",
+      "prediction": "1",
+      "target": "8",
+      "template_family": "tau_phi"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-c5a5a825d873f48ea3a3",
+      "expression": "TAU(PHI(37))",
+      "prediction": "1",
+      "target": "9",
+      "template_family": "tau_phi"
+    },
+    {
+      "correct": false,
+      "example_id": "NTB-cd8b26583a9f20db9a17",
+      "expression": "TAU(PHI(57))",
+      "prediction": "1",
+      "target": "9",
+      "template_family": "tau_phi"
+    }
+  ]
+}

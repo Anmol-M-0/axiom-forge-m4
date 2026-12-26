@@ -1,0 +1,7 @@
+/target/
+.venv/
+__pycache__/
+*.pyc
+research/artifacts/burn-m1b/**
+research/artifacts/burn-m1b-r2/**
+*.tmp

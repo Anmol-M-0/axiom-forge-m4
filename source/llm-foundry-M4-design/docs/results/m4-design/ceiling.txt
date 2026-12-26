@@ -1,0 +1,7 @@
+numeric_choice {'n': 11340, 'unique and right': 11340}
+constrained_choice {'n': 9072, 'unique and right': 9071, 'tie incl. label': 1}
+binary_gate {'n': 7560, 'unique and right': 7560}
+ordinal_score {'n': 4421, 'unique and right': 4417, 'wrong': 4}
+ranking {'n': 7560, 'unique and right': 7548, 'tie incl. label': 12}
+tree_branch {'n': 7417, 'unique and right': 7417}
+graph_navigation {'n': 4536, 'unique and right': 4402, 'tie incl. label': 134}

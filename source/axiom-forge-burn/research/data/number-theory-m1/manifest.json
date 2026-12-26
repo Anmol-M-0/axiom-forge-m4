@@ -1,0 +1,43 @@
+{
+  "critical_note": "Formal-expression experiment; not a natural-language competence benchmark.",
+  "dataset": "axiom-forge-number-theory-m1",
+  "hashes": {
+    "examples.jsonl": "6a72354caca5c15328f1b1e73154ff3485399700f6f1917585695edcf73dab33",
+    "ood_combined.jsonl": "97cf46d93b9596a7cb78e33e08030e4f3923d09780a28ed59e9de09afec98b64",
+    "ood_composition.jsonl": "65ba9dacc347a49e435caa726204a0ebfe1038f89ef55d8167daed58dfeb45d9",
+    "ood_magnitude.jsonl": "0d654bebcd002d22f2aa2868acc34592f77c0d9eb32742525efbf8a539a101b8",
+    "test.jsonl": "0fe4c822ecb73afc8838112007b46b7119107896d33bac4b9e23a6fafd58f0f5",
+    "train.jsonl": "676206e20d6db48b568ced684788b0e48bc42894901ac482d4b63af48f1f15a4",
+    "validation.jsonl": "a74b845f8b7b86179f23b0d6bae84fc3c060890fd386cbf840dcbfd2a2261218"
+  },
+  "operators": [
+    "BIGOMEGA",
+    "COPRIME",
+    "DIVIDES",
+    "GCD",
+    "ISPRIME",
+    "LCM",
+    "OMEGA",
+    "PHI",
+    "SIGMA",
+    "TAU"
+  ],
+  "parameters": {
+    "magnitude_groups": 400,
+    "max_target": 65535,
+    "pair_groups": 1200,
+    "triple_groups": 650,
+    "unary_max": 60
+  },
+  "rows": 19013,
+  "seed": 20261225,
+  "split_counts": {
+    "ood_combined": 400,
+    "ood_composition": 1259,
+    "ood_magnitude": 3600,
+    "test": 1319,
+    "train": 10932,
+    "validation": 1503
+  },
+  "version": "axiom-number-theory-m1-v0.2.0"
+}

@@ -1,0 +1,43 @@
+=== MADE-UP ROWS, NOT THE SEED: this only shows that the checker works
+numeric_choice {'right': 1500, 'rows': 1500}
+ranking {'right': 298, 'rows': 300, 'tie with the label': 2}
+constrained_choice {'right': 299, 'rows': 300, 'tie with the label': 1}
+ordinal_score {'right': 300, 'rows': 300}
+binary_gate {'right': 900, 'rows': 900}
+tree_branch {'right': 214, 'rows': 214}
+graph_navigation {'right': 279, 'rows': 300, 'tie with the label': 21}
+rows not covered by the language {}
+--- open questions
+needs amount: {'binary_gate: error_rate in %': 600, 'ranking: risk in /10': 300, 'ranking: latency in ms': 300, 'constrained_choice: risk in /10': 300, 'constrained_choice: latency in ms': 300, 'ordinal_score: severity in /100': 300, 'ordinal_score: affected_scope in /100': 300}
+ordinal question states the weights: {'no': 300}
+abstain wording: {'Abstain': 300, 'Abstain: no option is feasible': 300}
+other option that mentions abstain: none
+options do not all have the same fields: none
+value with a leading zero: none
+graph with nodes that have no links: none
+graph with link targets that have no line of their own, so typos cannot be seen: none
+line of a node without links reads: {'none': 300}
+ACCEPTANCE CHECK 2 PASSES
+
+=== rows with planted faults
+ordinal_score {'label differs, second method agrees with the language': 1, 'rows': 1}
+numeric_choice {'TypeError': 1, 'rows': 1, 'differs from the second method': 1}
+ranking {'Missing': 1, 'rows': 1, 'differs from the second method': 1}
+graph_navigation {'right': 1, 'rows': 1}
+rows not covered by the language {}
+first example ordinal_score label differs, second method agrees with the language ('made-up-00000', 'Ok', [2], 0)
+first example numeric_choice second method ('made-up-00001', 'TypeError', [], [1])
+first example numeric_choice TypeError ('made-up-00001', 'TypeError', [], 1)
+first example ranking second method ('made-up-00002', 'Missing', [], [2])
+first example ranking Missing ('made-up-00002', 'Missing', [], 2)
+--- open questions
+needs amount: {'ordinal_score: severity in /100': 1, 'ordinal_score: affected_scope in /100': 1, 'ranking: risk in /10': 1, 'ranking: latency in ms': 1}
+ordinal question states the weights: {'no': 1}
+abstain wording: none
+other option that mentions abstain: none
+options do not all have the same fields: {'ranking': 1}
+value with a leading zero: {'value 012': 1}
+graph with nodes that have no links: none
+graph with link targets that have no line of their own, so typos cannot be seen: {'graph_navigation': 1}
+line of a node without links reads: {'none': 1}
+ACCEPTANCE CHECK 2 FAILS
